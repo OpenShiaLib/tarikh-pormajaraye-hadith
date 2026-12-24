@@ -1,0 +1,28 @@
+---
+slug: tarikh-pormajaraye-hadith
+source_id: "Tarid"
+source_key: "tarid-fa-tarikh-pormajaraye-hadith"
+title:
+  original: "تاریخ پرماجرای حدیث در گذر زمان"
+  en: "The Eventful History of Hadith Through Time"
+author:
+  original: "مجموعهٔ طرید (Tarid)"
+language: "fa"
+volume_count: 1
+license: free-publication (republished with permission of the collection owner)
+status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-24"
+canonical_fingerprint: "738a51af510a6d00d247c37d869afc3f6b7b03391307d2ca89cc7ac1d0e073f2"
+outputs:
+  web: published   # Astro Starlight static site from content/
+  pdf: published   # ConTeXt LMTX printable PDF
+  epub: published  # EPUB 3
+  translations: published  # 12-language Eshia pipeline
+provenance:
+  origin: "Tarid"
+  collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."
+  source_format: "canonical-json"
+  archived_at: "2026-12-21"
+  source_files_kept_verbatim: false

@@ -1,0 +1,840 @@
+{
+  "schema": "eshia.content/v1",
+  "slug": "tarikh-pormajaraye-hadith",
+  "language": "en",
+  "direction": "ltr",
+  "source_language": "fa",
+  "translated_from": "fa",
+  "source_files": [
+    "tarid-tarikh-pormajaraye-hadith.json"
+  ],
+  "stats": {
+    "files": 16,
+    "blocks": 182,
+    "pages": 0,
+    "footnotes": 0,
+    "images": 0,
+    "unresolved_anchors": 0,
+    "volumes": 1,
+    "volumes_skipped_corrupt": 0
+  },
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "1- What Is an 'Asl' in the Hadith Heritage?",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10386",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Have we ever heard anything about the “aṣl”?!"
+        },
+        {
+          "type": "p",
+          "text": "In the distant past [that is, during the presence of the Ahl al-Bayt (peace be upon them) among the people], the leaves upon which the hadiths of the Ahl al-Bayt were written were called an “aṣl”."
+        },
+        {
+          "type": "p",
+          "text": "Let us keep this word in mind, for in the texts to come we shall encounter this word and term a great deal."
+        },
+        {
+          "type": "p",
+          "text": "In truth, an “aṣl” is a booklet or written record whose author wrote down the hadiths it contains in a completely direct manner and without intermediary, having heard them from the tongue of the Infallible Imam (peace be upon him) himself; that is, he sat before the Infallible Imam, and the Infallible Imam spoke to him the hadith and the words; and he heard them and wrote them with his own hand. Thus, one of the most important characteristics of an “aṣl” is that it was written during the time of the presence of the Ahl al-Bayt. These writings were sometimes on sheets of paper and sometimes on skin."
+        },
+        {
+          "type": "p",
+          "text": "The important point is that an “aṣl” has a fundamental and significant difference from a “book”, which we shall address in the next post."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad, and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-002",
+      "title": "2- Difference Between an 'Asl' and a 'Book' in Hadith Transmission",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10395",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "What is the difference between an aṣl and a book?!"
+        },
+        {
+          "type": "p",
+          "text": "In the hadith milieu of the age of the Ahl al-Bayt (peace be upon them), whenever a transmitter gathered the written hadiths of others and classified them according to juridical chapters [such as purity, prayer, and zakat], or transmitted them from the Imam through intermediary transmitters and arranged them by subject, that work was called a “book”."
+        },
+        {
+          "type": "p",
+          "text": "In truth, in a “book” the trace of personal ijtihād and personal preference, or of intermediaries in transmission, is to be seen; whereas in an “aṣl” the transmitted text is untouched and pristine, and arises directly from the source of revelation and the Infallible Imam (peace be upon him)."
+        },
+        {
+          "type": "p",
+          "text": "For this very reason, the credibility and authoritativeness of an “aṣl” among the hadith scholars of that age were far higher and more decisive than those of a “book”."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad, and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-003",
+      "title": "3- Prohibition of Writing Hadith in the Era of Saqifah",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10416",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In that age, the greatest hardship for the Shiʿa of the Ahl al-Bayt (peace be upon them) was the “prohibition of writing hadith”."
+        },
+        {
+          "type": "p",
+          "text": "The leaders of the coup of Saqīfa and the usurping and tyrannical caliphs who had arisen from the womb of the school of Saqīfa had decreed that the writing of hadith was forbidden and a “crime”."
+        },
+        {
+          "type": "p",
+          "text": "And"
+        },
+        {
+          "type": "p",
+          "text": "by this law society was moving toward “compulsory orality”!"
+        },
+        {
+          "type": "p",
+          "text": "And"
+        },
+        {
+          "type": "p",
+          "text": "hadiths were disseminated only by word of mouth and by hearing"
+        },
+        {
+          "type": "p",
+          "text": "and"
+        },
+        {
+          "type": "p",
+          "text": "no one had the right to “write hadith”"
+        },
+        {
+          "type": "p",
+          "text": "and"
+        },
+        {
+          "type": "p",
+          "text": "any attempt to write and preserve hadith would cause the offender to be arrested or tortured, and might even lead to his death!"
+        },
+        {
+          "type": "p",
+          "text": "The Shiʿi hadith scholars, acting in accordance with the instruction of the Ahl al-Bayt, began to “write down” their hadiths in their homes in secrecy, and at times they would turn to writing hadiths in the depths of the night."
+        },
+        {
+          "type": "p",
+          "text": "This undertaking required the most intense concealment, such that many of them, in order to remain safe from government spies, would hide their writings within the walls of their houses, or, if they sensed danger, they were compelled to throw them into rivers or bury them so that they would not fall into the hands of ill-wishers."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad, and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-004",
+      "title": "4- Hardships of Travel in Gathering Hadith",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10441",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "One of the hardships faced by the hadith scholars in collecting and recording hadith was the “remoteness of the roads” and the “difficulty of journeys”."
+        },
+        {
+          "type": "p",
+          "text": "In that era the only means of travel were the horse, the donkey, and the camel. The hadith scholars were sometimes forced to travel for months along arduous routes, through scorching deserts and snowbound mountain passes, in order to receive but “a single hadith” from the presence of one of the special companions of the Infallible Imam (peace be upon him), or to reach the presence of the Imam himself and ask him directly."
+        },
+        {
+          "type": "p",
+          "text": "These journeys in search of hadith were a symbol of their scholarly jihad and their doctrinal jihad."
+        },
+        {
+          "type": "p",
+          "text": "Some of them spent their possessions on the path of reaching the teachings of the Ahl al-Bayt (peace be upon them), and at times lived in utter poverty, solely in the hope of obtaining a leaf or a page of the luminous speech of the Infallible Imam and transmitting it to the generations to come."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad, and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-005",
+      "title": "5- Shia Hadith Scholars and Preservation of Manuscripts",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10461",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Shiʿi hadith scholars, the guardians of the frontiers of belief"
+        },
+        {
+          "type": "p",
+          "text": "In history there are reports that the hadith scholars, in order to conceal their manuscripts from the agents of the usurping and tyrannical caliphs of the school of Saqīfa, would sew them into their garments and carry them with them, so that they would not be identified in the event of a search."
+        },
+        {
+          "type": "p",
+          "text": "Reports have also come down which recount how the Shiʿi hadith scholars, despite taqiyya and relentless pressures, would, with ingenuity and under the guise of “fabricated” occupations such as “greengrocer” or “cloth-seller”, establish contact with one another in coded fashion in order to exchange hadiths."
+        },
+        {
+          "type": "p",
+          "text": "The precious legacy that has reached us today we owe to the courage of that generation of hadith scholars."
+        },
+        {
+          "type": "p",
+          "text": "These books of hadith are the fruit of the heart’s blood of men who preferred the truth to their own personal security."
+        },
+        {
+          "type": "p",
+          "text": "They were in truth the guardians of the frontiers of belief, who, with the ink of the pen and the sacrifice of their lives, became a barrier against the distortion and forgetting of the lofty teachings of the Imamate."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-006",
+      "title": "6- Invalidity of Ijtihad Against an Explicit Text",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10488",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ijtihad in the face of an explicit text is invalid.!"
+        },
+        {
+          "type": "p",
+          "text": "In former times, \"giving a fatwa\" meant that a scholar, possessing complete mastery over the ahadith and the traditions remaining from the Ahl al-Bayt (may God's blessings be upon them), would extract the ruling that had been clearly stated in the words of the Infallibles and convey it to the person asking the question."
+        },
+        {
+          "type": "p",
+          "text": "In their view, a \"fatwa\" must and must be based on an \"explicit text.\""
+        },
+        {
+          "type": "p",
+          "text": "An explicit text means a statement from hadith and the Holy Qur'an whose meaning is so clear, manifest, and unambiguous that no one can have a different understanding of it, and it leaves no room for any doubt or hesitation."
+        },
+        {
+          "type": "p",
+          "text": "They held that if there was no text in a given case, one must choose silence; not that one should, relying on \"human reason,\" invent a ruling for that matter!"
+        },
+        {
+          "type": "p",
+          "text": "They held that one must pause before \"ambiguities.\" Of course, this is the belief of some of the hadith-oriented scholars of the Shi'a!"
+        },
+        {
+          "type": "p",
+          "text": "Other groups hold different views, which are not the subject of our discussion."
+        },
+        {
+          "type": "p",
+          "text": "Footnote:"
+        },
+        {
+          "type": "p",
+          "text": "Reason-oriented scholars, having adopted the principles of ijtihad from the scholars of the Saqifa school, rely on reason and rational justifications to issue rulings and fatwas."
+        },
+        {
+          "type": "p",
+          "text": "In reality, ijtihad at the very beginning of its course was a member of the Saqifa camp. Gradually, and through the efforts of the usuli scholars and their reason-centered endeavors, it also penetrated into the Ghadir camp, and now, having seized governmental power, it issues whatever fatwa and ruling the exigencies of its interests demand, and obliges others to carry it out by relying on the coercive force of government."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-007",
+      "title": "7- Hadith-Centeredness in Legal Rulings and Religious Authority",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10497",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A marja' al-taqlid must be a muhaddith."
+        },
+        {
+          "type": "p",
+          "text": "The fatwa of a marja' al-taqlid must be based on a hadith of the Ahl al-Bayt (peace be upon them)."
+        },
+        {
+          "type": "p",
+          "text": "The marja' al-taqlid and issuer of fatwas, when issuing a fatwa, must also state the hadith related to that fatwa.!"
+        },
+        {
+          "type": "p",
+          "text": "Some scholars held that the jurist must not go beyond the circle of ahadith and reports, and that \"giving a fatwa\" must be nothing but a reflection of the words of the Infallibles."
+        },
+        {
+          "type": "p",
+          "text": "The late Sayyid Hashim Bahrani, author of the valuable commentary \"al-Burhan,\" says: a fatwa must be the direct transmission of reports, and understanding the religion is not possible except through the words of the Infallibles. The scholar's giving of a fatwa is merely the repetition of their words. That is, when giving a fatwa, the scholar has the duty to recite the hadith of the Ahl al-Bayt to the person asking the question."
+        },
+        {
+          "type": "p",
+          "text": "In the book \"al-Wafi,\" belonging to Mulla Muhsin Fayd Kashani, it is stated: the primary sources of jurisprudence are the very \"ahadith and traditions of the Ahl al-Bayt,\" and the scholar has no duty other than the exposition of these ahadith."
+        },
+        {
+          "type": "p",
+          "text": "Other scholars also believed that a fatwa must be stated on the basis of a sound text, and that if a fatwa is stated without proof and a transmitted report-based evidence, this is an audacity toward the station of the Imamate."
+        },
+        {
+          "type": "p",
+          "text": "These scholars regarded \"giving a fatwa\" as a very heavy burden, for they believed that if a fatwa arose from \"deficient human understanding\" and differed from the \"real ruling of God\" that is with the Infallibles, it could take a person out of the religion!"
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-008",
+      "title": "8- Suspension of Judgment by Early Jurists in the Absence of Text",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10513",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The jurists and scholars of the early generations were hadith-oriented and held this belief."
+        },
+        {
+          "type": "p",
+          "text": "When we are confronted with a matter concerning whose lawfulness or unlawfulness we have no \"hadith, report, or verse,\" we must not and are not permitted to construct and issue a ruling for it by relying on rational principles or inferential rules."
+        },
+        {
+          "type": "p",
+          "text": "The righteous and upright scholars of the Shi'a in the past, in such cases, would \"pause.\" This means that in such a case one must remain silent and exercise precaution. For religion is not something for which a human being may, by mental arguments, lay down a \"law\"!"
+        },
+        {
+          "type": "p",
+          "text": "The Ahl al-Bayt (peace be upon them) have set forth the knowledge necessary for the guidance of mankind. Therefore, if a matter has been left unspoken in the reports, we have no right to invent an \"answer.\""
+        },
+        {
+          "type": "p",
+          "text": "\"Pausing\" here is not out of incapacity, but out of \"veneration and respect for the station of the sacred Lawgiver,\""
+        },
+        {
+          "type": "p",
+          "text": "that is, respect for God and the Prophet and the Imam."
+        },
+        {
+          "type": "p",
+          "text": "In reality, \"pausing\" is a kind of religious courtesy, so that the sanctuary of the words of the Infallibles may remain safe from the intrusion and interference of the human mind."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-009",
+      "title": "9- Difference Between Akhbari and Usuli Scholars",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10521",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "What is the difference between the Akhbari scholars and the Usuli scholars?!"
+        },
+        {
+          "type": "p",
+          "text": "One of the most frequently repeated and common questions of religious people who are given to study is this: what is the difference between the \"Akhbaris\" and the \"Usulis,\" and what exactly do these two views intend to teach and convey?!"
+        },
+        {
+          "type": "p",
+          "text": "The reality is that after the beginning of the era of Occultation and the Shi'a's lack of direct access to His Holiness Imam al-Zaman (may God hasten his reappearance), many schools and trends arose among the Shi'a, all of which claimed to be continuing the path of the Ahl al-Bayt (peace be upon him)."
+        },
+        {
+          "type": "p",
+          "text": "These schools are not confined merely to the \"Akhbaris\" and the \"Usulis,\" and other schools and currents also exist among them; yet in this brief treatment of this series of matters, and amid all those currents and schools, only a brief glance and a short examination will be made of these two schools, so that our principal ambiguities in defining these two schools may be removed!"
+        },
+        {
+          "type": "p",
+          "text": "In these short writings, these two schools will be introduced with a concise and summarized exposition; and those esteemed persons who wish to know these two schools more fully and more precisely may refer to other sources."
+        },
+        {
+          "type": "p",
+          "text": "This text has been written with the spirit and sensibility of the \"defense of hadith,\" and in this writing an effort is made to explicate the centrality of the \"hadith\" in religious devotion."
+        },
+        {
+          "type": "p",
+          "text": "Khabar means hadith; therefore, an \"Akhbari\" is one who holds that he must take his religion only from the Two Weighty Things [the hadiths and the Holy Qur'an]."
+        },
+        {
+          "type": "p",
+          "text": "The \"Akhbaris\" hold that the only valid source for knowing the religious duties is \"the reports and hadiths of the Ahl al-Bayt,\" and that human reason has no independent role in this domain. They do not accept emulation of a non-infallible Imam, they reject the use of the science of \"rijal\" and conjectural ijtihadi suppositions, and they emphasize that one must rely upon the hadith compendia and act according to them."
+        },
+        {
+          "type": "p",
+          "text": "By contrast, the \"Mujtahids\" and the \"Usulis\" hold the view that \"reason\" and \"ijtihad\" must stand alongside \"the Holy Qur'an\" and \"hadith.\""
+        },
+        {
+          "type": "p",
+          "text": "The \"Akhbaris\" and the \"Mujtahids\" have had many disputes and disagreements with one another throughout history. One of the most important disagreements between the \"Akhbaris\" and the \"Mujtahids\" concerns their view of the authority of reports and, in particular, the \"science of rijal.\""
+        },
+        {
+          "type": "p",
+          "text": "The Mujtahids say: for the acceptance of a hadith, its isnad must be examined through the science of rijal so that its transmitters may all be trustworthy; whereas the Akhbaris do not accept this basis and say: this is not the method of the Ahl al-Bayt (peace be upon him) and the special companions of the Ahl al-Bayt, and this method has been taken from the followers of the Sunna of Mu'awiya (may God's curse be upon him) and the adherents of the leaders of the coup of Saqifa."
+        },
+        {
+          "type": "p",
+          "text": "The Akhbaris have certainty in the soundness of the earlier hadith compendia, such as the noble book al-Kafi and Wasa'il al-Shi'a."
+        },
+        {
+          "type": "p",
+          "text": "The Akhbaris say: if the content of a hadith is in agreement with the Holy Qur'an and the Sunna, that is sufficient for it to be relied upon [even if its rijal and isnad are weak]; whereas the Usulis and Mujtahids say: the criterion for the soundness of a hadith is a \"sound isnad\" and its conformity with \"usuli principles.\""
+        },
+        {
+          "type": "p",
+          "text": "For more precise information and greater knowledge, let us please refer to other sources, but let us remember that ijtihad at the outset was a member of the camp of Saqifa, which over time, through the neglect, carelessness, and heedlessness of the Shi'a, penetrated into the camp of Ghadir."
+        },
+        {
+          "type": "p",
+          "text": "The condition of the Shi'a today, and the formation of a religious government in the absence of the infallible Imam by a group of philosophers, Sufis, and those who shun and oppose religion who hold sway over Iranian society, is among the results of the performance of the Usuli party."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-010",
+      "title": "10- Definition of a Mujtahid from the Usuli and Akhbari Perspectives",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10538",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Akhbari-ism and Usuli-ism are two schools in the domain of conveying and transmitting the reports and hadiths of the Ahl al-Bayt (peace be upon them), and each claims that it is moving upon the correct path."
+        },
+        {
+          "type": "p",
+          "text": "From the viewpoint of the Usulis, a \"Mujtahid\" is one who, by using rules called \"usul al-fiqh,\" can derive the ruling of God from the proofs. In simple terms, he can understand what ruling God has given in such-and-such a matter."
+        },
+        {
+          "type": "p",
+          "text": "In this view, if you reject the ruling of the Mujtahid, it is as though you have rejected the ruling of God, and this is reckoned as associating partners with God."
+        },
+        {
+          "type": "p",
+          "text": "On the other hand, the Akhbaris hold that one must refer to \"the jurist who transmits the hadith of the infallible Imam (peace be upon him)\"; and the jurist is obliged to give the answers of those who refer to him on the basis of hadith and the verses of the Holy Qur'an."
+        },
+        {
+          "type": "p",
+          "text": "The Akhbari scholars hold that a scholar has no right to give his own opinion and view; rather, he must deliver the word of the Holy Qur'an or the Proof of God to the people."
+        },
+        {
+          "type": "p",
+          "text": "The Usuli Mujtahids say: we too deliver the word of the Holy Qur'an or the Proof of God to the people; but in response, the Akhbaris hold that this \"usul al-fiqh\" of which the Mujtahids boast is not so pure nor so taken from the Ahl al-Bayt, and that some of its matters are either \"fabricated\" or have been taken from the books, sources, and reports of the followers of the coup of Saqifa."
+        },
+        {
+          "type": "p",
+          "text": "It is recommended that, for precision in research, one refer to the primary sources..."
+        },
+        {
+          "type": "p",
+          "text": "Postscript:"
+        },
+        {
+          "type": "p",
+          "text": "The editorial board of the Tarid channel holds a special and particular respect for all scholars who convey the religion to the people in the manner of the Ahl al-Bayt, and of course it must be known that both the Akhbari scholars and the Usuli scholars have been a source of service and of the preservation of the Shi'i heritage; yet some of the Usuli scholars have also been the source of great and ruinous errors."
+        },
+        {
+          "type": "p",
+          "text": "For example, the fatwa of Sheikh Ja'far Kashif al-Ghita in threatening Fath-Ali Shah Qajar with a fatwa against him and a fatwa for war with Russia caused many regions of the Shi'i lands to fall into the possession of the Slavic and Orthodox Russians."
+        },
+        {
+          "type": "p",
+          "text": "Likewise, the issuance of a fatwa for the killing of the late Mirza Muhammad Akhbari, which led to the martyrdom of that late figure and to the harassment and torment of the people of his household."
+        },
+        {
+          "type": "p",
+          "text": "Worse than all, this Usuli mujtahid and jurist has impugned and weakened the reports and narrations concerning the martyrdom of the blessed Mother, Fatimah al-Zahra (peace be upon her)."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-011",
+      "title": "11- Beyond the Akhbari-Usuli Dispute",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10571",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our aim is neither to become Akhbari nor to be Usuli.!"
+        },
+        {
+          "type": "p",
+          "text": "The dispute of «Akhbarism and Usulism» has always existed and it seems it will always exist as well."
+        },
+        {
+          "type": "p",
+          "text": "But truly, why must there be a «dispute» between these two?! Why must there be a «fiery» disagreement between these two schools, full of improper words?!"
+        },
+        {
+          "type": "p",
+          "text": "We have reason and the power of analysis and the capacity for assessment and the power of discernment and the power of distinction, and better than all, we have the reports and hadiths of the Ahl al-Bayt (peace be upon them), which are the decisive criterion in difficulties, ambiguities, and occurring events."
+        },
+        {
+          "type": "p",
+          "text": "Is it not possible, with just these, to discern which school has the «correct» or «more correct» method?!"
+        },
+        {
+          "type": "p",
+          "text": "Must one necessarily hurl insults and speak ill and improperly and make accusations?!"
+        },
+        {
+          "type": "p",
+          "text": "Must a fatwa of killing and a verdict of apostasy be issued?"
+        },
+        {
+          "type": "p",
+          "text": "Is it not possible that both schools have useful and correct points, but that one has preponderance and superiority over the other [in terms of correctness]?!"
+        },
+        {
+          "type": "p",
+          "text": "Why must accusations be made?!"
+        },
+        {
+          "type": "p",
+          "text": "Why must one demean?!"
+        },
+        {
+          "type": "p",
+          "text": "Indeed, a more important question: if we, the Imami Shi'ites, wish to learn religious teachings and correct beliefs, must we necessarily be either Akhbari or Usuli?!"
+        },
+        {
+          "type": "p",
+          "text": "Is it not possible that we be neither Akhbari nor Usuli?!"
+        },
+        {
+          "type": "p",
+          "text": "We must delve a little into these two schools and see what they say."
+        },
+        {
+          "type": "p",
+          "text": "It is certainly not the case that we must necessarily be one of these two."
+        },
+        {
+          "type": "p",
+          "text": "Our aim is neither to become Akhbari nor to be Usuli.!"
+        },
+        {
+          "type": "p",
+          "text": "Our aim is the correct and precise understanding of «beliefs»."
+        },
+        {
+          "type": "p",
+          "text": "Our aim is the correct and precise knowledge of the «Infallible Imam (peace be upon him)»."
+        },
+        {
+          "type": "p",
+          "text": "Our aim is to grow and rise in doctrinal and devotional teachings."
+        },
+        {
+          "type": "p",
+          "text": "The aim is the correct understanding of the religion of God."
+        },
+        {
+          "type": "p",
+          "text": "The dispute of Akhbari and Usuli is not our subject at all. But as general information, we shall take a brief look at these two schools and..."
+        },
+        {
+          "type": "p",
+          "text": "Please, for specialized research, refer to sources other than this writing."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-012",
+      "title": "12- The Place of Hadith in Shia Ethics",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10595",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ethics in Shi'ism is from the instructions of the Pure Imams (peace be upon them)."
+        },
+        {
+          "type": "p",
+          "text": "One of the emptiest analyses that has become common among some religious individuals, and is unfortunately childish and devoid of scholarly weight and rational proof, is that, for example, as soon as a person among a group speaks of a «hadith» or demands a hadith or seeks a hadith-based and narrational proof, some people very quickly say to him: «Are you an Akhbari?!» and they use this term in such a way as if, for example, they are belittling and discrediting that person or trying to show him as having deviant tendencies and as being among religious minorities."
+        },
+        {
+          "type": "p",
+          "text": "Whereas we have a duty, in religiosity and in acting upon the religion of God, to seek «proof»."
+        },
+        {
+          "type": "p",
+          "text": "Is seeking proof and demanding a hadith a deviation?!"
+        },
+        {
+          "type": "p",
+          "text": "Why should anyone be upset and aggrieved and troubled that a person is seeking the «hadith of Muhammad and the Family of Muhammad»?!"
+        },
+        {
+          "type": "p",
+          "text": "Only a Nasibi follower of the Saqifah coup could have enmity and opposition to such a matter!"
+        },
+        {
+          "type": "p",
+          "text": "Therefore, such judgments that seek to attach a label to someone [and moreover a label about which they have no understanding at all and have only heard from here and there!]; are unfair, unethical, and completely incorrect, and their reason is also a lack of literacy in the history of the Shi'i scholars. For half of the Shi'i scholars [and rather more] have been hadith-oriented and have had hadith-based inclinations."
+        },
+        {
+          "type": "p",
+          "text": "Should they also be insulted?!"
+        },
+        {
+          "type": "p",
+          "text": "Our aim is that we may be able to explain in this series of writings that difference in viewpoint has always existed among the Shi'ites and the scholars, and this difference should not lead to belittlement and discrediting."
+        },
+        {
+          "type": "p",
+          "text": "Please, for specialized research, refer to sources other than this writing, and let it not be limited to this series of writings alone.!"
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Family of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-013",
+      "title": "13- Necessity of Understanding the Foundations of Usulis and Akhbaris",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10617",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It is good that we learn the foundations of the Usulis and the Akhbaris and study about them.!"
+        },
+        {
+          "type": "p",
+          "text": "Why, in our society [even the scholarly and seminary society], is inclination toward «hadith» and making «hadith» the basis considered a doctrinal deviation?!"
+        },
+        {
+          "type": "p",
+          "text": "Why have some individuals created a label called «Akhbari» and «Akhbarism», and as soon as a person wishes to conduct a research on a hadith or seeks a narrational and hadith-based proof for a subject or point, they very quickly say to him «Akhbari»?!"
+        },
+        {
+          "type": "p",
+          "text": "The interesting point here is that most of those who attach labels themselves do not have a correct and definite definition of the term «Akhbari»."
+        },
+        {
+          "type": "p",
+          "text": "Is it a deviation that a person wishes to know what the view of the Ahl al-Bayt (peace be upon them) is in every matter?!"
+        },
+        {
+          "type": "p",
+          "text": "That is, on the Day of Resurrection will one be reproached for why he went after the reports and hadiths of Muhammad (may God bless him and his Household) and his pure and infallible Household, who are the proofs of God over His creatures?!"
+        },
+        {
+          "type": "p",
+          "text": "Is hadith-orientation and hadith-centredness not a \"value\"?!"
+        },
+        {
+          "type": "p",
+          "text": "Is the demand for hadith not a \"distinction\"?!"
+        },
+        {
+          "type": "p",
+          "text": "In an age when irreligion and hostility to religion have become widespread, is it not valuable that there are still persons who seek the speech, the words, and the reports of Muhammad and the Household of Muhammad?!"
+        },
+        {
+          "type": "p",
+          "text": "Is it permissible that a person of scholarly inquiry who seeks to learn hadith should be repelled with a single label, and that he should be made cold and hopeless toward religion and religiosity?!"
+        },
+        {
+          "type": "p",
+          "text": "Please, for specialised research, refer to sources other than this writing, and do not be content with this series of writings alone.!"
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Household of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-014",
+      "title": "14- The Unjust Attribution of Anti-Rationalism to Akhbaris",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10639",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Do the Akhbari scholars have no intellect?!"
+        },
+        {
+          "type": "p",
+          "text": "One of the most astonishing objections that the Usuli scholars raise against the Akhbari scholars is that they do not accept the intellect."
+        },
+        {
+          "type": "p",
+          "text": "Such a false belief causes people, without any study or investigation, to become unwittingly averse to the Akhbaris."
+        },
+        {
+          "type": "p",
+          "text": "People imagine and feel how backward they are. After all, is it possible for anyone to remain distant and keep away from the intellect, this God-given bounty and this inward imam?!"
+        },
+        {
+          "type": "p",
+          "text": "But this is only a lie and a deliberate, malicious accusation. It is a claim that many people have not investigated, and have accepted only out of trust in the dominant power of propaganda and publicity over the seminaries and society."
+        },
+        {
+          "type": "p",
+          "text": "If we are a little astute, we perceive a contradiction in this claim."
+        },
+        {
+          "type": "p",
+          "text": "On the one hand they say: the Akhbaris are excessively people of hadith and hadith-centred; and on the other hand they say: the Akhbaris do not accept the intellect."
+        },
+        {
+          "type": "p",
+          "text": "The question is this: if the Akhbaris are people of hadith and insist upon absolute obedience to the hadiths, then they must surely have seen the hadiths concerning the intellect in the Shi'i books; and they must surely be aware of the praise of the intellect by the Ahl al-Bayt (peace be upon them)."
+        },
+        {
+          "type": "p",
+          "text": "Well, this Akhbari group never rejects or denies any hadith. Therefore they cannot reject the intellect or fail to accept it."
+        },
+        {
+          "type": "p",
+          "text": "So"
+        },
+        {
+          "type": "p",
+          "text": "where has this matter of the \"denial of the intellect\" by the Akhbaris come from?!"
+        },
+        {
+          "type": "p",
+          "text": "Where is the root of this false claim?!"
+        },
+        {
+          "type": "p",
+          "text": "What, truly, is the view of the Akhbaris concerning the intellect?!..."
+        },
+        {
+          "type": "p",
+          "text": "Please, for specialised research, refer to sources other than this writing, and do not be content with this series of writings alone.!"
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Household of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-015",
+      "title": "15- View of Allamah Majlisi the First on the Four Books",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10924",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The View of 'Allama Mulla Muhammad-Taqi Majlisi concerning the Books of the Leaders of Hadith"
+        },
+        {
+          "type": "p",
+          "text": "The mursal hadiths of Muhammad ibn Ya'qub al-Kulayni and Muhammad ibn Babawayh al-Qummi [al-Saduq] — may God have mercy upon them both — nay, indeed all of their hadiths that are in \"al-Kafi\" and \"Kitab man la yahduruhu al-faqih\", may all be called sound; for the testimony of these two great shaykhs is no less than the testimony of the experts of rijal, nay, certainly it is better."
+        },
+        {
+          "type": "p",
+          "text": "Source: Lawami' Sahibqirani: vol. 1, p. 105."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Household of Muhammad and hasten their relief."
+        }
+      ]
+    },
+    {
+      "id": "ch-016",
+      "title": "16- Words of the Commander of the Faithful (AS) on Categories of Hadith",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:11383",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "His Holiness, our Master, the Imam, the Commander of the Faithful, 'Ali (peace be upon him), concerning the hadiths transmitted from His Holiness the Noble Messenger (may God bless him and his Household), said:"
+        },
+        {
+          "type": "p",
+          "text": "O people! The reports that are available to the people are both true and false; both right and lie; both abrogating and abrogated; both general and particular; both decisive and ambiguous; both reports that were correctly preserved and reports that were transmitted by conjecture and surmise."
+        },
+        {
+          "type": "p",
+          "text": "In the time of the Prophet (may God bless him and his Household) so many lies were attributed to that Holy Personage that he stood and delivered a sermon and said: \"Whoever deliberately attributes a lie to me, his place is filled with fire.\""
+        },
+        {
+          "type": "p",
+          "text": "Know that those who transmit hadith are of four categories, and there is no fifth:"
+        },
+        {
+          "type": "p",
+          "text": "First, the hypocrite who displays faith and wears the mask of Islam. He fears no sin and seeks not to avoid it, and deliberately attributes a lie to the Prophet (may God bless him and his Household). If people knew that he was a lying hypocrite, they would not accept from him and would not confirm his lying speech; but in their ignorance they say: he was a companion of the Prophet, he saw the Messenger of God and heard hadith from him, and took from him; so they accept his lying hadith, whereas God has informed you of the hypocrites as was necessary and has described them for you. They remained after the Prophet (may God bless him and his Household) and drew near to the leaders of misguidance and the callers to the Fire with lies and slander; so they gave them authority and rule, and they were mounted upon the necks of the people, and through them they attained the world. Verily the people are with the rulers and with the world, except for him whom God preserves; this is one of those four groups."
+        },
+        {
+          "type": "p",
+          "text": "Second are those who err, that is, one who heard something from the Prophet (may God bless him and his Household) by mistake and did not preserve his words correctly, and took something by conjecture, yet does not lie deliberately; he narrates what he has at hand, acts upon it, and says: “I heard it from the Prophet (may God bless him and his Household).” If the Muslims knew that he had erred and had taken it for other than what was real, they would not accept it from him, and if he himself came to know that he had erred, he would abandon it."
+        },
+        {
+          "type": "p",
+          "text": "Third — the ignorant who are not versed in hadith: one who heard that the Prophet (may God bless him and his Household) commanded something, then forbade it, and he does not know; or he heard that he forbade something, then commanded it, and he is unaware. Thus he preserved the abrogated but does not know the abrogating. If he knew that his hadith was abrogated, he would abandon it, and if the Muslims also did not know that his narration was abrogated, they would abandon it."
+        },
+        {
+          "type": "p",
+          "text": "Fourth — the truthful preservers; the fourth group is one who neither lies against God nor attributes a lie to His Prophet; he detests falsehood out of fear of God and out of reverence for the Messenger of God (may God bless him and his Household). He did not err in what he heard from the Prophet (may God bless him and his Household), but rather preserved it with all its aspects. And he narrates it just as he heard it, without diminution or addition. Thus he preserved the abrogating and acted upon it, and preserved the abrogated and kept away from it; he recognized the particular and the general, the decisive and the ambiguous, and placed each in its own place."
+        },
+        {
+          "type": "p",
+          "text": "Sometimes a saying from the Messenger of God (may God bless him and his Household) bore two meanings: a general saying and a particular saying. Someone would hear it without understanding what God and His Prophet intended by that speech; so he would interpret it according to his own desire, and without knowing its true meaning, for what purpose it was uttered, and why it was said so, he would preserve and narrate it. Not all the companions of the Prophet (may God bless him and his Household) were such that they would ask him about something and seek its true meaning, to the point that some would be pleased when a desert Arab or some questioner would come and ask him something so that they might hear his answer; but I would ask about whatever came to my mind and would preserve it. So this is the cause of the differences in narrations that exist among the people."
+        },
+        {
+          "type": "p",
+          "text": "Source: Nahj al-Balagha: Sermon 210."
+        },
+        {
+          "type": "p",
+          "text": "O God, bless Muhammad and the Household of Muhammad and hasten their relief."
+        }
+      ]
+    }
+  ],
+  "title": "The Eventful History of the Hadith through the Passage of Time"
+}
