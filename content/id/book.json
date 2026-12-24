@@ -1,0 +1,840 @@
+{
+  "schema": "eshia.content/v1",
+  "slug": "tarikh-pormajaraye-hadith",
+  "language": "id",
+  "direction": "ltr",
+  "source_language": "fa",
+  "translated_from": "fa",
+  "source_files": [
+    "tarid-tarikh-pormajaraye-hadith.json"
+  ],
+  "stats": {
+    "files": 16,
+    "blocks": 182,
+    "pages": 0,
+    "footnotes": 0,
+    "images": 0,
+    "unresolved_anchors": 0,
+    "volumes": 1,
+    "volumes_skipped_corrupt": 0
+  },
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "1- Apa Itu 'Asl' dalam Warisan Hadis?",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10386",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pernahkah kita hingga kini mendengar sesuatu tentang “asl”?!"
+        },
+        {
+          "type": "p",
+          "text": "Pada masa-masa lampau [yakni pada masa kehadiran Ahlulbait (semoga damai atas mereka) di tengah-tengah manusia], lembaran-lembaran tempat hadis-hadis Ahlulbait dituliskan disebut “asl”."
+        },
+        {
+          "type": "p",
+          "text": "Kata ini hendaklah kita ingat baik-baik, karena dalam naskah-naskah selanjutnya kita akan banyak bersentuhan dengan kata dan istilah ini."
+        },
+        {
+          "type": "p",
+          "text": "Pada hakikatnya, “asl” adalah sebutan bagi juz atau tulisan yang penulisnya mencatat hadis-hadis di dalamnya secara sepenuhnya langsung dan tanpa perantara dari lisan Imam Maksum (semoga damai atasnya) sendiri; yakni ia duduk di hadapan Imam Maksum, lalu Imam Maksum menyampaikan hadis dan perkataan kepadanya; dan ia mendengarnya lalu menuliskannya dengan tangannya sendiri. Maka, salah satu ciri terpenting “asl” adalah bahwa ia ditulis pada masa kehadiran Ahlulbait. Tulisan-tulisan ini kadang berada pada lembaran-lembaran kertas dan kadang pula pada kulit."
+        },
+        {
+          "type": "p",
+          "text": "Hal pentingnya adalah bahwa “asl” memiliki perbedaan yang mendasar dan penting dengan “kitab”, yang akan kita bahas pada tulisan berikutnya."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-002",
+      "title": "2- Perbedaan 'Asl' dan 'Kitab' dalam Periwayatan Hadis",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10395",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Apakah perbedaan antara asl dan kitab?!"
+        },
+        {
+          "type": "p",
+          "text": "Dalam ruang hadis pada masa Ahlulbait (semoga damai atas mereka), setiap kali seorang perawi menghimpun hadis-hadis tertulis milik orang lain lalu mengelompokkannya berdasarkan bab-bab fikih [seperti thaharah, salat, zakat], atau meriwayatkannya dari Imam melalui perantara para perawi lain lalu menyusunnya secara tematik, maka karya tersebut disebut “kitab”."
+        },
+        {
+          "type": "p",
+          "text": "Pada hakikatnya, dalam “kitab” terlihat jejak ijtihad dan selera pribadi, atau perantara-perantara periwayatan; tetapi dalam “asl”, teks riwayat itu utuh dan masih murni, serta secara langsung bersumber dari sumber wahyani dan Imam Maksum (semoga damai atasnya)."
+        },
+        {
+          "type": "p",
+          "text": "Karena itulah, keabsahan dan kehujjahan sebuah “asl” di kalangan para muhaddits pada masa itu jauh lebih tinggi dan lebih pasti daripada sebuah “kitab”."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-003",
+      "title": "3- Pelarangan Penulisan Hadis pada Masa Saqifah",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10416",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pada masa itu, kesulitan terbesar bagi para pengikut setia Ahlulbait (semoga damai atas mereka) adalah “larangan menulis hadis”."
+        },
+        {
+          "type": "p",
+          "text": "Para pemimpin kudeta Saqifah serta para khalifah perampas dan zalim yang muncul dari rahim mazhab Saqifah telah memerintahkan bahwa menulis hadis adalah terlarang dan merupakan sebuah “kejahatan”."
+        },
+        {
+          "type": "p",
+          "text": "Dan"
+        },
+        {
+          "type": "p",
+          "text": "dengan undang-undang ini, masyarakat pun bergerak menuju “oralitas paksa”!"
+        },
+        {
+          "type": "p",
+          "text": "Dan"
+        },
+        {
+          "type": "p",
+          "text": "hadis-hadis hanya tersebar melalui lisan ke lisan dan secara pendengaran"
+        },
+        {
+          "type": "p",
+          "text": "dan"
+        },
+        {
+          "type": "p",
+          "text": "tidak seorang pun berhak “menulis hadis”"
+        },
+        {
+          "type": "p",
+          "text": "dan"
+        },
+        {
+          "type": "p",
+          "text": "setiap upaya untuk menulis dan menyimpan hadis menyebabkan orang yang bersalah itu ditahan atau disiksa, bahkan mungkin berujung pada kematiannya!"
+        },
+        {
+          "type": "p",
+          "text": "Para muhaddits Syiah, dalam suasana demikian, bertindak sesuai perintah Ahlulbait dan mulai “menuliskan” hadis-hadis mereka di rumah-rumah mereka secara sembunyi-sembunyi, dan adakalanya mereka menulis hadis-hadis itu di tengah malam."
+        },
+        {
+          "type": "p",
+          "text": "Pekerjaan ini menuntut penyembunyian yang sangat ketat, sedemikian rupa sehingga banyak di antara mereka, demi tetap aman dari mata-mata pemerintah, menyembunyikan tulisan-tulisan mereka di dalam dinding-dinding rumah, atau apabila merasakan bahaya, terpaksa membuangnya ke sungai-sungai atau menguburnya agar tidak jatuh ke tangan para penentang."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-004",
+      "title": "4- Kesulitan Perjalanan dalam Mengumpulkan Hadis",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10441",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Salah satu kesulitan para muhaddits dalam mengumpulkan dan menuliskan hadis adalah “jauhnya perjalanan” dan “sulitnya perjalanan-perjalanan” itu."
+        },
+        {
+          "type": "p",
+          "text": "Pada masa itu, sarana perjalanan hanyalah kuda, keledai, dan unta. Para muhaddits terpaksa kadang menempuh perjalanan selama berbulan-bulan melalui jalur-jalur yang sangat sulit dilalui, di padang pasir yang membakar dan di celah-celah pegunungan yang tertutup salju, hanya untuk menerima “satu hadis” dari hadirat salah seorang sahabat khusus Imam Maksum (semoga damai atasnya), atau untuk sampai ke hadirat Imam sendiri dan bertanya langsung kepada beliau."
+        },
+        {
+          "type": "p",
+          "text": "Perjalanan-perjalanan ini dalam rangka mencari hadis merupakan lambang jihad ilmiah dan jihad akidah mereka."
+        },
+        {
+          "type": "p",
+          "text": "Sebagian dari mereka menghabiskan harta mereka di jalan untuk mencapai makrifat Ahlulbait (semoga damai atas mereka), dan adakalanya hidup dalam kefakiran yang mutlak; semata-mata dengan harapan dapat memperoleh selembar atau satu halaman dari kalam nurani Imam Maksum dan mewariskannya kepada generasi-generasi sesudahnya."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-005",
+      "title": "5- Ulama Hadis Syiah dan Pelestarian Manuskrip",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10461",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para muhaddits Syiah, para penjaga perbatasan-perbatasan akidah"
+        },
+        {
+          "type": "p",
+          "text": "Dalam sejarah telah datang laporan-laporan bahwa para muhaddits, untuk menyembunyikan naskah-naskah tulisan tangan mereka dari tangan para petugas khalifah perampas dan zalim dari mazhab Saqifah, menjahitnya di dalam pakaian mereka dan membawanya serta, agar tidak dikenali apabila terjadi pemeriksaan."
+        },
+        {
+          "type": "p",
+          "text": "Demikian pula telah datang laporan-laporan yang mengisahkan bagaimana para muhaddits Syiah, meskipun berada dalam taqiyah dan di bawah tekanan-tekanan yang tiada henti, dengan kecerdikan dan dalam kedok pekerjaan-pekerjaan “buatan” seperti “penjual sayur” atau “penjual kain”, menjalin hubungan satu sama lain secara bersandi untuk saling mempertukarkan hadis."
+        },
+        {
+          "type": "p",
+          "text": "Warisan yang sangat berharga yang kini telah sampai ke tangan kita ini adalah berkat keberanian generasi para muhaddits tersebut."
+        },
+        {
+          "type": "p",
+          "text": "Kitab-kitab hadis ini adalah buah dari kepedihan hati orang-orang yang lebih mengutamakan kebenaran daripada keamanan diri mereka sendiri."
+        },
+        {
+          "type": "p",
+          "text": "Mereka pada hakikatnya adalah para penjaga perbatasan-perbatasan akidah yang dengan tinta pena dan pengorbanan jiwa, menjadi benteng penghalang di jalan penyimpangan dan pelupaan terhadap ajaran-ajaran luhur imamah."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-006",
+      "title": "6- Batalnya Ijtihad di Hadapan Nas",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10488",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ijtihad yang berhadapan dengan nash adalah batil!"
+        },
+        {
+          "type": "p",
+          "text": "Pada masa dahulu, “memberi fatwa” bermakna bahwa seorang alim, dengan penguasaan penuh yang ia miliki atas hadis-hadis dan atsar yang tersisa dari Ahlulbait (semoga damai atas mereka), mengambil hukum yang telah datang dengan jelas dalam perkataan para Ma'shumin, lalu menyampaikannya kepada orang yang bertanya."
+        },
+        {
+          "type": "p",
+          "text": "Menurut mereka, “fatwa” harus dan wajib bersandar pada “nash yang tegas”."
+        },
+        {
+          "type": "p",
+          "text": "Nash yang tegas adalah perkataan dari hadis dan Al-Qur'an yang maknanya sedemikian jelas, terang, dan tanpa kesamaran sehingga tidak seorang pun dapat memiliki pemahaman yang berbeda darinya, dan tidak menyisakan ruang bagi keraguan sedikit pun."
+        },
+        {
+          "type": "p",
+          "text": "Mereka berkeyakinan bahwa apabila di suatu tempat tidak terdapat nash, maka harus dipilih sikap diam; bukan malah dengan bersandar pada “akal manusia” menciptakan suatu hukum untuk persoalan itu!"
+        },
+        {
+          "type": "p",
+          "text": "Mereka berkeyakinan bahwa di hadapan “syubhat” harus dilakukan tawaqquf. Tentu saja ini adalah keyakinan sebagian ulama Syiah yang berporos pada hadis!"
+        },
+        {
+          "type": "p",
+          "text": "Kelompok-kelompok lain memiliki pandangan-pandangan lain yang berbeda, yang bukan tempat pembahasan kita."
+        },
+        {
+          "type": "p",
+          "text": "Catatan:"
+        },
+        {
+          "type": "p",
+          "text": "Para ulama yang berporos pada akal, dengan mengambil prinsip-prinsip ijtihad dari para ulama mazhab Saqifah, dengan bersandar pada akal dan pembenaran-pembenaran rasional, melakukan pengeluaran hukum dan fatwa."
+        },
+        {
+          "type": "p",
+          "text": "Pada hakikatnya, ijtihad pada awal mulanya adalah anggota barisan Saqifah. Lambat laun, dengan upaya para ulama ushul dan usaha mereka yang berporos pada akal, ia juga menerobos masuk ke dalam barisan Ghadir, dan kini dengan menggenggam kekuasaan pemerintahan, ia mengeluarkan setiap fatwa dan hukum yang dituntut oleh kepentingannya, lalu mewajibkan orang lain untuk melaksanakannya dengan bertumpu pada kekuatan pemaksa pemerintahan."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-007",
+      "title": "7- Sentralitas Hadis dalam Fatwa dan Marjaiyah",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10497",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Marja taklid haruslah seorang muhaddits."
+        },
+        {
+          "type": "p",
+          "text": "Fatwa marja taklid harus bersandar pada hadis Ahlulbait (semoga damai atas mereka)."
+        },
+        {
+          "type": "p",
+          "text": "Marja taklid dan pemberi fatwa, pada saat mengeluarkan fatwa, harus pula menyampaikan hadis yang berkaitan dengan fatwa tersebut!"
+        },
+        {
+          "type": "p",
+          "text": "Sebagian ulama berkeyakinan bahwa seorang faqih tidak boleh keluar dari lingkaran hadis-hadis dan riwayat-riwayat, dan “memberi fatwa” harus semata-mata merupakan pantulan dari perkataan para Ma'shumin."
+        },
+        {
+          "type": "p",
+          "text": "Almarhum Sayyid Hasyim Bahrani, penulis tafsir yang berharga “al-Burhan”, berkata: fatwa harus merupakan penukilan langsung dari riwayat-riwayat, dan pemahaman agama tidak mungkin terwujud kecuali melalui perkataan para Ma'shumin. Pemberian fatwa oleh seorang alim tidak lain hanyalah pengulangan perkataan mereka. Artinya, seorang alim pada saat memberi fatwa berkewajiban membacakan hadis Ahlulbait kepada orang yang bertanya."
+        },
+        {
+          "type": "p",
+          "text": "Dalam kitab “al-Wafi” karya Mulla Muhsin Faidh Kasyani disebutkan: sumber-sumber utama fikih adalah “hadis-hadis dan atsar Ahlulbait” itu sendiri, dan seorang alim tidak memiliki kewajiban selain menjelaskan hadis-hadis ini."
+        },
+        {
+          "type": "p",
+          "text": "Ulama-ulama lain juga berkeyakinan bahwa fatwa harus dinyatakan berdasarkan nash yang sahih, dan jika fatwa dinyatakan tanpa dalil dan tanpa sandaran riwayat, maka hal itu merupakan kelancangan terhadap kedudukan imamah."
+        },
+        {
+          "type": "p",
+          "text": "Para ulama ini memandang “pemberian fatwa” sebagai suatu beban yang sangat berat, sebab mereka berkeyakinan bahwa apabila fatwa lahir dari “pemahaman manusia yang terbatas” dan berbeda dengan “hukum hakiki Allah” yang ada pada para Ma'shumin, maka hal itu dapat mengeluarkan seseorang dari agama!"
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-008",
+      "title": "8- Tawaqquf Para Fikih Terdahulu saat Ketiadaan Nas",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10513",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para fuqaha dan ulama salaf berporos pada hadis dan demikianlah keyakinan mereka."
+        },
+        {
+          "type": "p",
+          "text": "Ketika kita berhadapan dengan suatu persoalan yang mengenai halal atau haramnya kita tidak memiliki “hadis, riwayat, dan ayat” apa pun, kita tidak boleh dan tidak diizinkan untuk membuat dan mengeluarkan suatu hukum baginya dengan bertumpu pada prinsip-prinsip rasional atau kaidah-kaidah istinbath."
+        },
+        {
+          "type": "p",
+          "text": "Para ulama Syiah yang saleh dan wara' di masa lalu, dalam keadaan seperti ini melakukan “tawaqquf”. Artinya, dalam keadaan seperti itu harus diam dan mengambil sikap ihtiyat. Sebab agama bukanlah sesuatu yang dengannya manusia hendak menetapkan “hukum” melalui penalaran-penalaran akalnya!"
+        },
+        {
+          "type": "p",
+          "text": "Ahlulbait (semoga damai atas mereka) telah menjelaskan ilmu-ilmu yang diperlukan untuk petunjuk manusia. Maka apabila suatu persoalan dibiarkan tanpa keterangan dalam riwayat-riwayat, kita tidak berhak menciptakan “jawaban”."
+        },
+        {
+          "type": "p",
+          "text": "“Tawaqquf” di sini bukanlah karena ketidakmampuan, melainkan karena “pengagungan dan penghormatan kepada kedudukan Syari' yang suci”,"
+        },
+        {
+          "type": "p",
+          "text": "yakni penghormatan kepada Allah, Utusan Allah, dan Imam."
+        },
+        {
+          "type": "p",
+          "text": "Pada hakikatnya, “tawaqquf” adalah sejenis adab keagamaan agar batas kemuliaan perkataan para Ma'shumin tetap aman dari campur tangan dan rekayasa akal manusia."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-009",
+      "title": "9- Perbedaan Ulama Akhbari dan Usuli",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10521",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Apakah perbedaan antara ulama Akhbari dan ulama Ushuli?!"
+        },
+        {
+          "type": "p",
+          "text": "Salah satu pertanyaan yang sering berulang dan lazim di kalangan orang-orang beragama yang gemar membaca adalah: apakah perbedaan antara “Akhbari” dan “Ushuli”, dan sebenarnya kedua pandangan ini hendak mengajarkan dan menyampaikan persoalan apa?!"
+        },
+        {
+          "type": "p",
+          "text": "Hakikatnya adalah bahwa setelah dimulainya era gaibah dan tidak adanya akses langsung kaum Syiah kepada Imam Zaman (semoga Allah menyegerakan kemenangannya), banyak madrasah dan mazhab bermunculan di tengah kaum Syiah, yang semuanya mengaku melanjutkan jalan Ahlulbait (semoga damai atasnya)."
+        },
+        {
+          "type": "p",
+          "text": "Mazhab-mazhab ini tidak hanya diringkas menjadi «Akhbari» dan «Ushuli», dan terdapat pula mazhab-mazhab serta aliran-aliran lain di antaranya; namun dalam ringkasan dari rangkaian pembahasan ini, dan di antara seluruh aliran dan mazhab tersebut, hanya akan dilakukan sepintas pandang dan penelaahan singkat terhadap kedua mazhab ini agar kesamaran-kesamaran utama kita dalam mendefinisikan kedua mazhab ini dapat tersingkir!"
+        },
+        {
+          "type": "p",
+          "text": "Dalam tulisan-tulisan singkat ini, kedua mazhab ini akan diperkenalkan dengan uraian yang ringkas dan padat; dan para pembesar yang berkeinginan mengenal kedua mazhab ini secara lebih banyak dan lebih tepat, dapat merujuk kepada sumber-sumber lain."
+        },
+        {
+          "type": "p",
+          "text": "Tulisan ini disusun dengan semangat dan cita rasa «pembelaan terhadap hadis», dan dalam tulisan ini terdapat upaya untuk menjelaskan sentralitas «hadis» dalam keberagamaan."
+        },
+        {
+          "type": "p",
+          "text": "Khabar berarti hadis; oleh karena itu «Akhbari» berarti orang yang meyakini bahwa ia harus mengambil agamanya hanya dari Tsaqalain [hadis-hadis dan Al-Qur'an]."
+        },
+        {
+          "type": "p",
+          "text": "«Akhbari» meyakini bahwa satu-satunya sumber yang sahih untuk mengenal kewajiban-kewajiban syar'i adalah «riwayat-riwayat dan hadis-hadis Ahlulbait», dan akal manusia tidak memiliki peran independen dalam ranah ini. Mereka tidak menerima taqlid kepada imam yang tidak maksum, menolak penggunaan ilmu «rijal» dan dugaan-dugaan ijtihadi, serta menegaskan bahwa seseorang harus bersandar pada himpunan-himpunan hadis dan beramal sesuai dengannya."
+        },
+        {
+          "type": "p",
+          "text": "Sebaliknya, «mujtahid» dan «Ushuli» berkeyakinan bahwa «akal» dan «ijtihad» harus diletakkan di samping «Al-Qur'an» dan «hadis»."
+        },
+        {
+          "type": "p",
+          "text": "«Akhbari» dan «mujtahid» sepanjang sejarah telah memiliki banyak persengketaan dan perselisihan satu sama lain. Salah satu perselisihan terpenting antara «Akhbari» dan «mujtahid» berkaitan dengan pandangan mereka terhadap keabsahan riwayat dan khususnya «ilmu rijal»."
+        },
+        {
+          "type": "p",
+          "text": "Para mujtahid berkata: untuk menerima sebuah hadis, isnad-nya harus diperiksa melalui ilmu rijal agar semua perawinya dapat dipercaya, sedangkan Akhbari tidak menerima landasan ini dan berkata: ini bukanlah metode Ahlulbait (semoga damai atasnya) dan para sahabat khusus Ahlulbait, dan metode ini diambil dari para pengikut sunnah Mu'awiyah (semoga laknat Allah atasnya) dan para pengikut pemimpin kudeta Saqifah."
+        },
+        {
+          "type": "p",
+          "text": "Akhbari memiliki keyakinan terhadap kesahihan himpunan-himpunan riwayat terdahulu seperti kitab Syarif al-Kafi dan Wasa'il al-Syiah."
+        },
+        {
+          "type": "p",
+          "text": "Akhbari berkata: jika kandungan sebuah hadis selaras dengan Al-Qur'an dan Sunnah, hal itu sudah cukup untuk dipercayai [bahkan jika rijal dan isnad-nya lemah]; sedangkan para Ushuli dan mujtahid berkata: tolok ukur kesahihan sebuah hadis adalah «isnad yang sahih» dan kesesuaiannya dengan «kaidah-kaidah usuli»."
+        },
+        {
+          "type": "p",
+          "text": "Untuk keterangan yang lebih tepat dan pengetahuan yang lebih luas, hendaklah kita merujuk kepada sumber-sumber lain, namun perlu kita ingat bahwa ijtihad pada awal mulanya merupakan bagian dari kubu Saqifah, yang seiring berjalannya waktu, karena kelalaian, kesembronoan, dan kealpaan kaum Syiah, menyusup ke dalam kubu Ghadir."
+        },
+        {
+          "type": "p",
+          "text": "Keadaan kaum Syiah hari ini dan pembentukan pemerintahan agama pada masa ketiadaan Imam yang maksum oleh sekelompok filsuf, sufi, serta sikap lari dari agama dan permusuhan terhadap agama yang menguasai masyarakat Iran, merupakan salah satu akibat dari kinerja kelompok Ushuli."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kelapangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-010",
+      "title": "10- Definisi Mujtahid menurut Pandangan Usuli dan Akhbari",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10538",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Akhbarigari dan Usuligari adalah dua mazhab dalam bidang penjelasan dan periwayatan khabar serta hadis-hadis Ahlulbait (semoga damai atas mereka), dan masing-masing mengklaim bahwa mereka berjalan di atas jalur yang benar."
+        },
+        {
+          "type": "p",
+          "text": "Dari sudut pandang Ushuli, «mujtahid» adalah seseorang yang dengan menggunakan kaidah-kaidah yang bernama «ushul fiqh» dapat menyimpulkan hukum Tuhan dari dalil-dalil. Dengan bahasa sederhana, ia dapat memahami hukum apa yang telah diberikan Tuhan dalam suatu perkara tertentu."
+        },
+        {
+          "type": "p",
+          "text": "Dalam cara pandang semacam ini, jika Anda menolak hukum mujtahid, seolah-olah Anda telah menolak hukum Tuhan, dan hal ini terhitung sebagai syirik kepada Tuhan."
+        },
+        {
+          "type": "p",
+          "text": "Di sisi lain, Akhbari meyakini bahwa seseorang harus merujuk kepada «faqih perawi hadis Imam yang maksum (semoga damai atasnya)»; dan faqih berkewajiban memberikan jawaban kepada para perujuk berdasarkan hadis dan ayat-ayat Al-Qur'an."
+        },
+        {
+          "type": "p",
+          "text": "Para ulama Akhbari meyakini bahwa seorang alim tidak berhak memberikan pendapat dan pandangan dari dirinya sendiri; melainkan ia harus menyampaikan firman Al-Qur'an atau hujjah Tuhan kepada masyarakat."
+        },
+        {
+          "type": "p",
+          "text": "Para mujtahid Ushuli berkata: kami juga menyampaikan firman Al-Qur'an atau hujjah Tuhan kepada masyarakat, namun sebagai jawabannya, Akhbari meyakini bahwa «ushul fiqh» yang dibangga-banggakan oleh para mujtahid itu tidaklah sedemikian jernih dan tidak pula diambil dari Ahlulbait, dan sebagian persoalannya ada yang «buatan» atau diambil dari kitab-kitab, sumber-sumber, dan khabar para pengikut kudeta Saqifah."
+        },
+        {
+          "type": "p",
+          "text": "Dianjurkan untuk ketelitian dalam penelitian agar merujuk kepada sumber-sumber asli..."
+        },
+        {
+          "type": "p",
+          "text": "Catatan:"
+        },
+        {
+          "type": "p",
+          "text": "Redaksi kanal Tarid memberikan penghormatan khusus dan istimewa kepada seluruh ulama yang menyampaikan agama kepada masyarakat dengan metode Ahlulbait, dan tentu kita harus mengetahui bahwa baik ulama Akhbari maupun ulama Ushuli telah menjadi sumber khidmat dan penjagaan warisan Syiah, namun sejumlah ulama Ushuli juga telah menjadi sumber kesalahan-kesalahan besar dan merusak."
+        },
+        {
+          "type": "p",
+          "text": "Sebagai contoh, fatwa Syaikh Ja'far Kasyif al-Ghitha' dalam mengancam Fath-Ali Syah Qajar dengan fatwa melawannya dan fatwa untuk berperang melawan Rusia, menyebabkan banyak wilayah dari negeri-negeri Syiah jatuh ke tangan orang-orang Rusia Slavia dan Ortodoks."
+        },
+        {
+          "type": "p",
+          "text": "Demikian pula dikeluarkannya fatwa pembunuhan terhadap almarhum Mirza Muhammad Akhbari yang berujung pada kesyahidan almarhum tersebut serta gangguan dan penyiksaan terhadap ahli rumahnya."
+        },
+        {
+          "type": "p",
+          "text": "Lebih buruk dari semuanya, mujtahid dan faqih Usuli ini telah menggugurkan dan melemahkan khabar-khabar serta riwayat-riwayat yang berkaitan dengan kesyahidan Hadhrat Ibu, Fatimah Zahra (semoga damai atasnya)."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah faraj mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-011",
+      "title": "11- Melampaui Polemik Akhbarisme dan Usulisme",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10571",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tujuan kami bukanlah menjadi Akhbari dan bukan pula menjadi Usuli.!"
+        },
+        {
+          "type": "p",
+          "text": "Perseteruan «Akhbarisme dan Usulisme» selalu ada dan tampaknya akan selalu ada pula."
+        },
+        {
+          "type": "p",
+          "text": "Tetapi sungguh, mengapa harus ada «perseteruan» di antara keduanya ini?! Mengapa harus ada perbedaan «membara» yang penuh dengan ungkapan-ungkapan yang tidak layak di antara kedua mazhab ini?!"
+        },
+        {
+          "type": "p",
+          "text": "Kita memiliki akal dan kemampuan analisis serta daya menilai dan kemampuan membedakan dan daya memilah, dan lebih baik dari semuanya, kita memiliki khabar-khabar dan hadis-hadis Ahlulbait (semoga damai atas mereka) yang merupakan pemisah kebenaran dalam persoalan-persoalan, kerancuan-kerancuan, dan peristiwa-peristiwa yang terjadi."
+        },
+        {
+          "type": "p",
+          "text": "Apakah dengan semua ini saja tidak dapat dipahami mazhab mana yang memiliki metode «benar» atau «lebih benar»?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah harus mencaci-maki dan mengucapkan kata-kata buruk dan tidak layak serta menuduh?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah harus mengeluarkan fatwa pembunuhan dan hukum kemurtadan?"
+        },
+        {
+          "type": "p",
+          "text": "Apakah tidak mungkin bahwa kedua mazhab sama-sama memiliki pendapat-pendapat yang bermanfaat dan benar, namun yang satu memiliki keunggulan dan kelebihan [dari segi kebenaran] atas yang lain?!"
+        },
+        {
+          "type": "p",
+          "text": "Mengapa harus menuduh?!"
+        },
+        {
+          "type": "p",
+          "text": "Mengapa harus merendahkan?!"
+        },
+        {
+          "type": "p",
+          "text": "Pada dasarnya ada sebuah pertanyaan yang lebih penting: jika kita, Syiah Imamiyah, ingin mempelajari makrifat-makrifat keagamaan dan keyakinan-keyakinan yang benar, apakah kita harus menjadi Akhbari atau Usuli?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah tidak bisa kita bukan Akhbari dan bukan pula Usuli?!"
+        },
+        {
+          "type": "p",
+          "text": "Kita harus sedikit mendalami kedua mazhab ini dan melihat apa yang mereka katakan."
+        },
+        {
+          "type": "p",
+          "text": "Tentu saja tidak ada ketentuan bahwa kita harus menjadi salah satu dari keduanya."
+        },
+        {
+          "type": "p",
+          "text": "Tujuan kami bukanlah menjadi Akhbari dan bukan pula menjadi Usuli.!"
+        },
+        {
+          "type": "p",
+          "text": "Tujuan kami adalah pemahaman yang benar dan tepat tentang «keyakinan-keyakinan»."
+        },
+        {
+          "type": "p",
+          "text": "Tujuan kami adalah pengenalan yang benar dan tepat tentang «Imam Maksum (semoga damai atasnya)»."
+        },
+        {
+          "type": "p",
+          "text": "Tujuan kami adalah bertumbuh dan naik dalam ajaran-ajaran akidah dan wilayah."
+        },
+        {
+          "type": "p",
+          "text": "Tujuannya adalah pemahaman yang benar tentang agama Allah."
+        },
+        {
+          "type": "p",
+          "text": "Perseteruan Akhbari dan Usuli sama sekali bukan persoalan kita. Namun sebagai pengetahuan umum, kita akan menoleh sekilas kepada kedua mazhab ini dan..."
+        },
+        {
+          "type": "p",
+          "text": "Mohon untuk penelitian khusus merujuklah kepada sumber-sumber lain selain tulisan ini."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah faraj mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-012",
+      "title": "12- Kedudukan Hadis dalam Akhlak Syiah",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10595",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Akhlak dalam Syiah berasal dari petunjuk-petunjuk para Imam yang Suci (semoga damai atas mereka)."
+        },
+        {
+          "type": "p",
+          "text": "Salah satu analisis paling hampa yang telah beredar di kalangan sebagian orang beragama dan sayangnya bersifat kekanak-kanakan serta kosong dari bobot ilmiah dan dalil akal, adalah bahwa misalnya ketika seseorang di tengah suatu majelis berbicara tentang «hadis» atau menuntut hadis atau mencari dalil riwayat dan hadis, sebagian orang dengan sangat cepat berkata kepadanya: «Apakah kamu Akhbari?!» dan mereka menggunakan kata ini sedemikian rupa seolah-olah mereka sedang merendahkan dan menghancurkan orang tersebut atau berusaha menunjukkan bahwa ia memiliki kecenderungan-kecenderungan menyimpang dan termasuk golongan minoritas keagamaan."
+        },
+        {
+          "type": "p",
+          "text": "Padahal kita berkewajiban dalam keberagamaan dan pengamalan agama Allah untuk mencari «dalil»."
+        },
+        {
+          "type": "p",
+          "text": "Apakah meminta dalil dan menuntut hadis adalah penyimpangan?!"
+        },
+        {
+          "type": "p",
+          "text": "Mengapa seseorang harus merasa kesal, sakit hati, dan resah karena ada orang yang mencari «hadis Muhammad dan keluarga Muhammad»?!"
+        },
+        {
+          "type": "p",
+          "text": "Hanya seorang Nashibi pengikut kudeta Saqifah yang dapat memiliki permusuhan dan penentangan terhadap persoalan semacam ini!"
+        },
+        {
+          "type": "p",
+          "text": "Maka dari itu, jenis penghakiman seperti ini yang hendak menempelkan suatu label kepada seseorang [padahal label yang sama sekali tidak mereka kenal dan hanya mereka dengar dari sana-sini!]; adalah ketidakadilan, tidak berakhlak, dan sama sekali tidak benar, dan sebabnya pun adalah rendahnya pengetahuan dalam bidang sejarah para ulama Syiah. Karena separuh dari ulama Syiah [bahkan lebih] berporos pada hadis dan memiliki kecenderungan-kecenderungan hadis."
+        },
+        {
+          "type": "p",
+          "text": "Apakah mereka juga harus dihina?!"
+        },
+        {
+          "type": "p",
+          "text": "Tujuan kami adalah agar kami dapat menjelaskan dalam rangkaian tulisan ini bahwa perbedaan dalam pandangan selalu ada di kalangan Syiah dan para ulamanya, dan perbedaan ini tidak boleh berujung pada perendahan dan penghancuran."
+        },
+        {
+          "type": "p",
+          "text": "Mohon untuk penelitian khusus merujuklah kepada sumber-sumber lain selain tulisan ini dan jangan hanya mencukupkan diri dengan rangkaian tulisan ini saja.!"
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah faraj mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-013",
+      "title": "13- Pentingnya Memahami Dasar-Dasar Usuli dan Akhbari",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10617",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Adalah baik bila kita mempelajari landasan-landasan para Usuli dan Akhbari serta mengkajinya.!"
+        },
+        {
+          "type": "p",
+          "text": "Mengapa di tengah masyarakat kita [bahkan masyarakat ilmiah dan hawzawi] kecenderungan kepada «hadis» dan menjadikan «hadis» sebagai landasan dianggap sebagai penyimpangan akidah?!"
+        },
+        {
+          "type": "p",
+          "text": "Mengapa sebagian orang membuat label bernama «Akhbari» dan «Akhabarisme», dan begitu seseorang hendak meneliti suatu hadis atau mencari dalil riwayat dan hadis untuk suatu persoalan dan pembahasan, dengan sangat cepat mereka mengatakan kepadanya «Akhbari»?!"
+        },
+        {
+          "type": "p",
+          "text": "Hal yang menarik adalah bahwa kebanyakan pemberi label itu sendiri tidak memiliki definisi yang benar dan jelas tentang kata «Akhbari»."
+        },
+        {
+          "type": "p",
+          "text": "Apakah keinginan seseorang untuk mengetahui apa pandangan Ahlulbait (semoga damai atas mereka) dalam setiap persoalan adalah penyimpangan?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah artinya pada hari Kiamat nanti ia akan ditegur mengapa engkau mencari khabar-khabar dan hadis-hadis Muhammad (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya) dan keluarga beliau yang suci dan maksum, yang merupakan hujjah-hujjah Allah atas makhluk-makhluk-Nya?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah bergelut dengan hadis dan berporos pada hadis itu bukan suatu “nilai”?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah menuntut hadis itu bukan suatu “keutamaan”?!"
+        },
+        {
+          "type": "p",
+          "text": "Di suatu zaman ketika sikap menjauhi agama dan memusuhi agama telah menjadi hal yang lumrah, apakah tidak bernilai bahwa masih ada orang-orang yang mencari sabda, kalam, dan khabar Muhammad dan keluarga Muhammad?!"
+        },
+        {
+          "type": "p",
+          "text": "Apakah pantas bahwa para peneliti yang sedang berusaha mempelajari hadis kita tolak dengan satu cap, lalu kita buat mereka menjadi dingin dan putus asa terhadap agama dan keberagamaan?!"
+        },
+        {
+          "type": "p",
+          "text": "Mohon, untuk penelitian yang bersifat khusus, rujuklah kepada sumber-sumber lain selain tulisan ini, dan janganlah hanya mencukupkan diri dengan rangkaian tulisan ini saja.!"
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-014",
+      "title": "14- Tuduhan Tidak Adil Anti-Rasionalisme terhadap Kaum Akhbari",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10639",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Apakah para ulama Akhbari tidak memiliki akal?!"
+        },
+        {
+          "type": "p",
+          "text": "Salah satu keberatan paling mengherankan yang dilontarkan para ulama Ushuli kepada para ulama Akhbari adalah bahwa mereka tidak menerima akal."
+        },
+        {
+          "type": "p",
+          "text": "Keyakinan dusta semacam ini menyebabkan orang-orang, tanpa kajian dan penelitian apa pun, tanpa sadar menjadi benci kepada kalangan Akhbari."
+        },
+        {
+          "type": "p",
+          "text": "Orang-orang membayangkan dan merasakan betapa tertinggalnya mereka itu. Bagaimana mungkin seseorang menjauh dan mengambil jarak dari akal, nikmat pemberian Tuhan ini dan imam batin ini?!"
+        },
+        {
+          "type": "p",
+          "text": "Namun ini hanyalah suatu kebohongan dan tuduhan yang disengaja serta sarat kedengkian. Ini adalah ucapan yang banyak orang belum pernah menelitinya, dan mereka hanya menerimanya karena kepercayaan kepada kekuatan propaganda dan pengaruh yang dominan atas hawzah-hawzah ilmiah dan masyarakat."
+        },
+        {
+          "type": "p",
+          "text": "Jika kita sedikit cerdas, kita akan menyadari adanya suatu kontradiksi dalam klaim ini."
+        },
+        {
+          "type": "p",
+          "text": "Di satu sisi mereka mengatakan: para Akhbari adalah ahlul-hadis secara berlebihan dan berporos pada hadis; dan di sisi lain mereka mengatakan: para Akhbari tidak menerima akal."
+        },
+        {
+          "type": "p",
+          "text": "Pertanyaannya adalah: jika para Akhbari adalah ahlul-hadis dan menekankan ketaatan murni kepada hadis-hadis, maka tentu mereka telah melihat hadis-hadis yang berkaitan dengan akal dalam kitab-kitab Syiah; dan tentu mereka mengetahui pujian terhadap akal oleh Ahlulbait (semoga damai atas mereka)."
+        },
+        {
+          "type": "p",
+          "text": "Nah, kelompok Akhbari ini tidak pernah menolak dan mengingkari satu hadis pun. Maka mereka tidak mungkin menolak akal dan tidak menerimanya."
+        },
+        {
+          "type": "p",
+          "text": "Maka"
+        },
+        {
+          "type": "p",
+          "text": "dari mana muncul persoalan “pengingkaran akal” oleh para Akhbari ini?!"
+        },
+        {
+          "type": "p",
+          "text": "Di manakah letak akar klaim keliru ini?!"
+        },
+        {
+          "type": "p",
+          "text": "Sebenarnya apa pandangan para Akhbari tentang akal?!..."
+        },
+        {
+          "type": "p",
+          "text": "Mohon, untuk penelitian yang bersifat khusus, rujuklah kepada sumber-sumber lain selain tulisan ini, dan janganlah hanya mencukupkan diri dengan rangkaian tulisan ini saja.!"
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-015",
+      "title": "15- Pandangan Allamah Majlisi Pertama tentang Kutub al-Arba'ah",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10924",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pandangan Allamah Mulla Muhammad Taqi Majlisi tentang kitab-kitab para tokoh hadis"
+        },
+        {
+          "type": "p",
+          "text": "“Hadis-hadis mursal Muhammad ibn Ya‘qub al-Kulayni dan Muhammad ibn Babawayh Qumi [as-Saduq] — semoga rahmat Allah tercurah kepada keduanya — bahkan seluruh hadis mereka yang terdapat dalam \"al-Kafi\" dan \"Kitab Man La Yahduruh al-Faqih\", semuanya dapat dikatakan sahih; karena kesaksian kedua syekh agung ini tidak lebih rendah daripada kesaksian para ahli rijal, bahkan tentu lebih baik.”"
+        },
+        {
+          "type": "p",
+          "text": "Sumber: Lawami‘-e Sahibqirani: jld. 1, hlm. 105."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kemenangan mereka."
+        }
+      ]
+    },
+    {
+      "id": "ch-016",
+      "title": "16- Sabda Amirul Mukminin (AS) tentang Macam-Macam Hadis",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:11383",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yang Mulia Maulana Imam Amirul Mukminin Ali (semoga damai atasnya) tentang hadis-hadis yang diriwayatkan dari Yang Mulia Rasulullah (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya) bersabda:"
+        },
+        {
+          "type": "p",
+          "text": "Wahai manusia! Hadis-hadis yang berada di tangan orang-orang, ada yang benar dan ada yang batil; ada yang jujur dan ada yang dusta; ada yang nasikh dan ada yang mansukh; ada yang umum dan ada yang khusus; ada yang muhkam dan ada yang mutasyabih; ada hadis-hadis yang benar-benar terjaga dengan tepat dan ada pula hadis-hadis yang diriwayatkan dengan sangkaan dan dugaan."
+        },
+        {
+          "type": "p",
+          "text": "Pada masa Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya), begitu banyak kedustaan yang dinisbatkan kepada beliau, sehingga beliau berdiri dan menyampaikan khutbah, lalu bersabda: “Barang siapa dengan sengaja menisbatkan dusta kepadaku, maka tempatnya adalah neraka yang dipenuhi api.”"
+        },
+        {
+          "type": "p",
+          "text": "Ketahuilah, orang-orang yang meriwayatkan hadis itu ada empat golongan, dan tidak ada yang kelima:"
+        },
+        {
+          "type": "p",
+          "text": "Pertama, seorang munafik yang menampakkan keimanan dan mengenakan topeng Islam. Ia tidak takut kepada dosa dan tidak menjauhinya, serta dengan sengaja menisbatkan kedustaan kepada Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya). Seandainya orang-orang mengetahui bahwa ia adalah seorang munafik pendusta, niscaya mereka tidak akan menerima darinya dan tidak akan membenarkan ucapannya yang dusta; tetapi dengan ketidaktahuan mereka berkata: ia adalah salah seorang sahabat Nabi, ia telah melihat Rasulullah, mendengar hadis darinya, dan mengambil darinya; maka mereka pun menerima hadis dustanya, padahal Allah telah memberitahukan kepadamu tentang kaum munafik sebagaimana yang semestinya, dan telah menjelaskan sifat-sifat mereka kepadamu. Mereka tetap ada setelah Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya), lalu mendekat kepada para pemimpin kesesatan dan para penyeru ke api neraka dengan kedustaan dan tuduhan, kemudian mereka diberi kekuasaan dan pemerintahan, lalu mereka menunggangi punggung manusia, dan melalui merekalah mereka mencapai dunia. Sesungguhnya manusia memang bersama para penguasa dan dunia, kecuali orang yang dijaga oleh Allah; inilah salah satu dari empat golongan itu."
+        },
+        {
+          "type": "p",
+          "text": "Kedua adalah orang-orang yang keliru, yakni seseorang yang telah mendengar sesuatu dari Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya) dengan keliru dan tidak menghafal dengan benar perkataan beliau itu, lalu ia menangkap sesuatu berdasarkan sangkaan, namun ia tidak berdusta dengan sengaja; ia meriwayatkan apa yang ada padanya, mengamalkannya, dan berkata: «Aku mendengar itu dari Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya)». Seandainya kaum Muslim mengetahui bahwa ia keliru dan mengira sesuatu yang tidak nyata, mereka tidak akan menerimanya darinya, dan ia sendiri pun jika menyadari bahwa ia keliru, niscaya ia akan meninggalkannya."
+        },
+        {
+          "type": "p",
+          "text": "Ketiga — orang-orang yang tidak sadar yang bukan ahli hadis. Seseorang yang mendengar Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya) memerintahkan sesuatu, kemudian melarangnya dan ia tidak mengetahui, atau ia mendengar beliau melarang sesuatu, kemudian memerintahkannya dan ia tidak menyadarinya; maka ia menghafal yang mansukh, tetapi tidak mengetahui yang nasikh. Seandainya ia mengetahui bahwa hadisnya telah dimansukh, niscaya ia meninggalkannya, dan seandainya kaum Muslim juga mengetahui bahwa riwayatnya telah dimansukh, niscaya mereka meninggalkannya."
+        },
+        {
+          "type": "p",
+          "text": "Keempat — para penghafal yang benar ucapannya; golongan keempat adalah orang yang tidak berdusta demi Allah dan tidak pula menisbatkan dusta kepada Nabi-Nya; ia membenci dusta karena takut kepada Allah dan karena memelihara kehormatan terhadap Utusan Allah (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya), ia tidak keliru dalam apa yang didengarnya dari Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya), bahkan ia menghafalnya dengan segala aspeknya. Dan ia meriwayatkannya sebagaimana yang ia dengar, tanpa kurang dan tanpa cela, maka ia menghafal yang nasikh dan mengamalkannya, serta menghafal yang mansukh dan menjauhinya; ia mengenal yang khusus dan yang umum, yang muhkam dan yang mutasyabih, dan meletakkan masing-masing pada tempatnya."
+        },
+        {
+          "type": "p",
+          "text": "Terkadang suatu perkataan dari Utusan Allah (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya) memiliki dua makna, suatu perkataan yang umum dan suatu perkataan yang khusus; seseorang mendengarnya tetapi tidak memahami maksud Allah dan Nabi-Nya dari perkataan itu; maka ia menafsirkannya menurut kehendaknya sendiri, dan tanpa mengetahui makna yang sebenarnya, untuk tujuan apa ia disampaikan, dan mengapa demikian diucapkan, ia menghafal dan meriwayatkannya. Tidak semua sahabat Nabi (semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya) sedemikian rupa sehingga mereka bertanya kepadanya tentang sesuatu dan meminta makna yang sebenarnya, sampai-sampai sebagian orang senang bila seorang Arab badui atau penanya datang kepada beliau dan bertanya sesuatu, lalu mereka mendengar jawabannya; tetapi aku, apa saja yang terlintas di benakku, aku tanyakan dan aku hafal. Maka inilah sebab-sebab perbedaan riwayat yang ada di tengah manusia."
+        },
+        {
+          "type": "p",
+          "text": "Sumber: Nahj al-Balaghah: Khutbah 210."
+        },
+        {
+          "type": "p",
+          "text": "Ya Allah, limpahkanlah salawat kepada Muhammad dan keluarga Muhammad, dan segerakanlah kelapangan mereka."
+        }
+      ]
+    }
+  ],
+  "title": "Sejarah hadis yang sarat peristiwa dalam lintasan zaman"
+}
