@@ -58,6 +58,6 @@ hero:
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- Necessidade de conhecer os fundamentos dos usulis e akhbaris</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- A atribuição injusta de irracionalismo aos akhbaris</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- A visão de Allamah Majlisi o Primeiro sobre os Quatro Livros</span></a></li>
-    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Palavra do Príncipe dos Crentes (AS) sobre as categorias de hadith</span></a></li>
+    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Palavra de Amir al-Mu'minin (AS) sobre as categorias de hadith</span></a></li>
   </ol>
 </section>

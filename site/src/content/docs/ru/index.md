@@ -58,6 +58,6 @@ hero:
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- Необходимость познания основ усулитов и ахбаритов</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- Несправедливое обвинение ахбаритов в антирационализме</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- Взгляд Алламы Маджлиси Первого на Четыре книги</span></a></li>
-    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Слова Повелителя правоверных (мир ему) о видах хадисов</span></a></li>
+    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Слова Амира аль-Муминина (мир ему) о видах хадисов</span></a></li>
   </ol>
 </section>

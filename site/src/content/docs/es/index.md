@@ -58,6 +58,6 @@ hero:
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- Necesidad de conocer los fundamentos de usulíes y ajbaríes</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- La atribución injusta de irracionalismo a los ajbaríes</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- La visión de Allamah Maylisi el Primero sobre los Cuatro Libros</span></a></li>
-    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Palabra del Príncipe de los Creyentes (AS) sobre los tipos de hadiz</span></a></li>
+    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Palabra de Amir al-Mu'minin (AS) sobre los tipos de hadiz</span></a></li>
   </ol>
 </section>

@@ -58,6 +58,6 @@ hero:
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- Necessity of Understanding the Foundations of Usulis and Akhbaris</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- The Unjust Attribution of Anti-Rationalism to Akhbaris</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- View of Allamah Majlisi the First on the Four Books</span></a></li>
-    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Words of the Commander of the Faithful (AS) on Categories of Hadith</span></a></li>
+    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">16- Words of Amir al-Mu'minin (AS) on Categories of Hadith</span></a></li>
   </ol>
 </section>
