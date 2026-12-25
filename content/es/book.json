@@ -1,0 +1,840 @@
+{
+  "schema": "eshia.content/v1",
+  "slug": "tarikh-pormajaraye-hadith",
+  "language": "es",
+  "direction": "ltr",
+  "source_language": "fa",
+  "translated_from": "fa",
+  "source_files": [
+    "tarid-tarikh-pormajaraye-hadith.json"
+  ],
+  "stats": {
+    "files": 16,
+    "blocks": 182,
+    "pages": 0,
+    "footnotes": 0,
+    "images": 0,
+    "unresolved_anchors": 0,
+    "volumes": 1,
+    "volumes_skipped_corrupt": 0
+  },
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "1- ¿Qué es un «Asl» en el patrimonio del hadiz?",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10386",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¿Hemos oído alguna vez algo acerca del «asl»?!"
+        },
+        {
+          "type": "p",
+          "text": "En tiempos remotos [es decir, en la época de la presencia de la Ahl al-Bayt (paz sea sobre ellos) entre la gente], se llamaba «asl» a los folios en los que se escribían los hadiz de la Ahl al-Bayt."
+        },
+        {
+          "type": "p",
+          "text": "Retengamos esta palabra, pues en los textos venideros nos toparemos mucho con este término y esta palabra."
+        },
+        {
+          "type": "p",
+          "text": "En realidad, se denomina «asl» a aquel cuaderno o escrito cuyo autor ha escuchado los hadiz que en él ha consignado de manera completamente directa y sin intermediario de la boca del propio Imam infalible (paz sea sobre él); es decir, que se haya sentado ante el Imam infalible, y el Imam infalible le haya pronunciado hadiz y palabras; y él los haya escuchado y los haya escrito con su propia mano. —Así pues, una de las características más importantes del «asl» es que fue escrito en la época de la presencia de la Ahl al-Bayt. Estos escritos estaban a veces sobre hojas de papel y a veces sobre piel."
+        },
+        {
+          "type": "p",
+          "text": "El punto importante es que el «asl» tiene una diferencia fundamental e importante con el «kitab», a la cual nos dedicaremos en la siguiente entrega."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-002",
+      "title": "2- Diferencia entre «Asl» y «Libro» en la transmisión del hadiz",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10395",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¿Cuál es la diferencia entre el asl y el kitab?!"
+        },
+        {
+          "type": "p",
+          "text": "En el ámbito del hadiz de la época de la Ahl al-Bayt (paz sea sobre ellos), cuando un transmisor recopilaba los hadiz escritos de otros y los clasificaba según capítulos jurídicos [como la pureza ritual, la oración, el zakat], o los transmitía del Imam por intermedio de otros transmisores y los organizaba por temas, a esa obra se la llamaba «kitab»."
+        },
+        {
+          "type": "p",
+          "text": "En realidad, en el «kitab» se advierte la huella del ijtihad y del criterio personal, o de intermediarios de transmisión; pero en el «asl» el texto de transmisión está intacto y virgen, y procede directamente de la fuente revelatoria y del Imam infalible (paz sea sobre él)."
+        },
+        {
+          "type": "p",
+          "text": "Por esta misma razón, la autoridad y la fuerza probatoria de un «asl» entre los estudiosos del hadiz de aquella época era con mucho superior y más concluyente que la de un «kitab»."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-003",
+      "title": "3- Prohibición de escribir el hadiz en la era de Saqifa",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10416",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En aquella época, la mayor dificultad para los chiíes de la Ahl al-Bayt (paz sea sobre ellos) era la «prohibición de escribir el hadiz»."
+        },
+        {
+          "type": "p",
+          "text": "Los líderes del golpe de Saqifa y los califas usurpadores y opresores surgidos del seno de la escuela de Saqifa habían ordenado que escribir el hadiz estaba prohibido y era un «delito»."
+        },
+        {
+          "type": "p",
+          "text": "Y"
+        },
+        {
+          "type": "p",
+          "text": "¡con esta ley la sociedad se encaminaba hacia una «oralidad forzosa»!"
+        },
+        {
+          "type": "p",
+          "text": "Y"
+        },
+        {
+          "type": "p",
+          "text": "los hadiz se difundían únicamente de boca en boca y por vía auditiva"
+        },
+        {
+          "type": "p",
+          "text": "Y"
+        },
+        {
+          "type": "p",
+          "text": "nadie tenía derecho a «escribir el hadiz»"
+        },
+        {
+          "type": "p",
+          "text": "Y"
+        },
+        {
+          "type": "p",
+          "text": "¡cualquier intento de escribir y conservar el hadiz hacía que el infractor fuera arrestado o torturado, e incluso podía conducir a su muerte!"
+        },
+        {
+          "type": "p",
+          "text": "Los estudiosos chiíes del hadiz, en tal atmósfera, actuaron por orden de la Ahl al-Bayt y comenzaron a «escribir» sus hadiz en sus casas en la clandestinidad, y a veces se dedicaban a escribir los hadiz en plena noche."
+        },
+        {
+          "type": "p",
+          "text": "Esto requería un ocultamiento extremo, de tal modo que muchos de ellos, para mantenerse a salvo de los espías del gobierno, escondían sus escritos en las paredes de las casas o, al sentir peligro, se veían obligados a arrojarlos a los ríos o a enterrarlos para que no cayeran en manos de los malquerientes."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-004",
+      "title": "4- Las penalidades de los viajes para recopilar el hadiz",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10441",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Una de las dificultades de los estudiosos del hadiz para la recopilación y la redacción del hadiz era la «lejanía de los caminos» y la «dureza de los viajes»."
+        },
+        {
+          "type": "p",
+          "text": "En aquella época, los medios de viaje eran únicamente el caballo, el asno y el camello. Los estudiosos del hadiz se veían obligados a veces a caminar durante meses por rutas intransitables, en desiertos abrasadores y en pasos montañosos bloqueados por la nieve, para recibir tan solo «un hadiz» de la presencia de uno de los compañeros especiales del Imam infalible (paz sea sobre él), o para llegar a la presencia del propio Imam y preguntarle directamente."
+        },
+        {
+          "type": "p",
+          "text": "Estos viajes en busca del hadiz eran un símbolo de su yihad científico y de su yihad doctrinal."
+        },
+        {
+          "type": "p",
+          "text": "Algunos de ellos gastaban sus bienes en el camino de alcanzar los conocimientos de la Ahl al-Bayt (paz sea sobre ellos) y a veces vivían en la pobreza absoluta. Solo con la esperanza de obtener una hoja y una página de la palabra luminosa del Imam infalible y transmitirla a las generaciones posteriores."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-005",
+      "title": "5- Los estudiosos chiíes del hadiz y la preservación de manuscritos",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10461",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Los estudiosos chiíes del hadiz, guardianes de las fronteras doctrinales"
+        },
+        {
+          "type": "p",
+          "text": "En la historia se ha reportado que los estudiosos del hadiz, para ocultar sus manuscritos de las manos de los agentes de los califas usurpadores y opresores de la escuela de Saqifa, los cosían en sus ropas y los llevaban consigo para no ser descubiertos en caso de inspección."
+        },
+        {
+          "type": "p",
+          "text": "Asimismo, se han reportado relatos que narran cómo los estudiosos chiíes del hadiz, a pesar de la taqiyya y de las presiones implacables, se comunicaban entre sí con inteligencia y bajo la apariencia de oficios «ficticios» como la «verdulería» o la «mercería», de manera cifrada, para intercambiar los hadiz."
+        },
+        {
+          "type": "p",
+          "text": "El valioso legado que hoy ha llegado a nuestras manos lo debemos al valor de aquella generación de estudiosos del hadiz."
+        },
+        {
+          "type": "p",
+          "text": "Estos libros de hadiz son el fruto del sufrimiento íntimo de hombres que prefirieron la verdad a su propia seguridad."
+        },
+        {
+          "type": "p",
+          "text": "En verdad, ellos eran los guardianes de las fronteras doctrinales, quienes, con el compuesto de la pluma y el sacrificio de la vida, se convirtieron en un dique frente a la alteración y el olvido de las elevadas enseñanzas del Imamato."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la Familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-006",
+      "title": "6- Invalidez del iytihad frente al texto explícito",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10488",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¡El iŷtihād frente al texto explícito es nulo!"
+        },
+        {
+          "type": "p",
+          "text": "En épocas antiguas, «emitir fetua» significaba que una persona sabia, con pleno dominio de los hadiz y los vestigios legados por la Gente de la Casa (paz sea sobre ellos), extraía aquel precepto que había sido expuesto con claridad en las palabras de los Infalibles y lo comunicaba a la persona que preguntaba."
+        },
+        {
+          "type": "p",
+          "text": "Desde su perspectiva, la «fetua» debía y debía estar fundamentada en un «texto explícito»."
+        },
+        {
+          "type": "p",
+          "text": "Un texto explícito es una palabra de un hadiz o del Sagrado Corán cuyo significado es tan claro, evidente y exento de ambigüedad que nadie puede tener de él una comprensión diferente y no deja lugar a ninguna duda ni vacilación."
+        },
+        {
+          "type": "p",
+          "text": "Ellos consideraban que si en algún lugar no existía un texto, debía optarse por el silencio; ¡y no que, apoyándose en la «razón humana», se inventara un precepto para ese asunto!"
+        },
+        {
+          "type": "p",
+          "text": "Ellos consideraban que ante las «ambigüedades» debía guardarse detención. Por supuesto, esta es la creencia de algunos de los sabios shiíes centrados en el hadiz."
+        },
+        {
+          "type": "p",
+          "text": "Otros grupos tienen opiniones diferentes, que no son objeto de nuestra discusión."
+        },
+        {
+          "type": "p",
+          "text": "Nota:"
+        },
+        {
+          "type": "p",
+          "text": "Los sabios centrados en la razón, tomando los principios del iŷtihād de los sabios de la escuela de Saqifa, se apoyan en la razón y en justificaciones racionales para emitir preceptos y fetuas."
+        },
+        {
+          "type": "p",
+          "text": "En realidad, el iŷtihād, al inicio mismo de su andadura, era miembro del campamento de Saqifa. Poco a poco, y con el esfuerzo de los sabios de los fundamentos y de su orientación racionalista, penetró también en el interior del campamento de Ghadir, y ahora, al apoderarse del poder gubernamental, emite cualquier fetua y precepto que exijan sus intereses y obliga a los demás a cumplirlo apoyándose en la fuerza coercitiva del gobierno."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la Familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-007",
+      "title": "7- Centralidad del hadiz en la fatua y la autoridad religiosa",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10497",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La autoridad de emulación debe ser muhaddiz."
+        },
+        {
+          "type": "p",
+          "text": "La fetua de la autoridad de emulación debe estar fundamentada en el hadiz de la Gente de la Casa (paz sea sobre ellos)."
+        },
+        {
+          "type": "p",
+          "text": "¡La autoridad de emulación y emisor de fetuas, al emitir la fetua, debe también exponer el hadiz correspondiente a esa fetua!"
+        },
+        {
+          "type": "p",
+          "text": "Algunos sabios consideraban que el jurista no debía salir del ámbito de los hadiz y los relatos, y que «emitir fetua» debía ser únicamente un reflejo de la palabra de los Infalibles."
+        },
+        {
+          "type": "p",
+          "text": "El difunto Sayyid Hashim Bahrani, autor de la valiosa exégesis «al-Burhan», dice: la fetua debe ser la transmisión directa de los relatos, y la comprensión de la religión no es posible sino a través de la palabra de los Infalibles. La emisión de fetua por parte del sabio es solo la repetición de la palabra de ellos. Es decir, el sabio, al momento de emitir la fetua, tiene el deber de leer el hadiz de la Gente de la Casa a la persona que pregunta."
+        },
+        {
+          "type": "p",
+          "text": "En el libro «al-Wafi», perteneciente a Mulla Muhsin Fayz Kashani, se afirma: las fuentes principales de la jurisprudencia son los mismos «hadiz y vestigios de la Gente de la Casa», y el sabio no tiene más deber que la explicación de estos hadiz."
+        },
+        {
+          "type": "p",
+          "text": "Otros sabios también creían que la fetua debía expresarse sobre la base de un texto auténtico, y que si la fetua se expresaba sin prueba ni fundamento en un relato, ello constituía una osadía ante la dignidad del Imamato."
+        },
+        {
+          "type": "p",
+          "text": "Estos sabios consideraban «emitir fetua» como una carga muy pesada, pues creían que si la fetua provenía de una «comprensión humana imperfecta» y difería del «precepto real de Dios», que se encuentra junto a los Infalibles, ¡podía sacar a la persona de la religión!"
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la Familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-008",
+      "title": "8- Suspensión de juicio de los antiguos juristas sin texto",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10513",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Los juristas y los sabios de antaño eran de orientación centrada en el hadiz y tenían esta convicción."
+        },
+        {
+          "type": "p",
+          "text": "Cuando nos enfrentamos a un asunto sobre cuya licitud o ilicitud no tenemos ningún «hadiz, relato ni versículo», no debemos ni tenemos permitido, apoyándonos en principios racionales o reglas inferenciales, fabricar y emitir un precepto para él."
+        },
+        {
+          "type": "p",
+          "text": "Los sabios piadosos y desprendidos de los shiíes en el pasado, en estas ocasiones, «se detenían». Es decir, en tal caso se debe guardar silencio y proceder con cautela. Pues la religión no es algo para que el ser humano quiera establecerle una «ley» mediante razonamientos mentales."
+        },
+        {
+          "type": "p",
+          "text": "La Gente de la Casa (paz sea sobre ellos) ha expuesto las ciencias necesarias para la guía de la humanidad. Por lo tanto, si un asunto ha quedado en silencio en los relatos, no tenemos derecho a inventar una «respuesta»."
+        },
+        {
+          "type": "p",
+          "text": "La «detención» aquí no es por incapacidad, sino por «veneración y respeto a la dignidad del Legislador Sagrado»,"
+        },
+        {
+          "type": "p",
+          "text": "es decir, respeto a Dios, al Profeta y al Imam."
+        },
+        {
+          "type": "p",
+          "text": "En realidad, la «detención» es una forma de cortesía religiosa, para que el ámbito de la palabra de los Infalibles permanezca a salvo de la intromisión y la manipulación de la mente humana."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la Familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-009",
+      "title": "9- Diferencia entre eruditos ajbaríes y usulíes",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10521",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¿Cuál es la diferencia entre los sabios ajbaríes y los sabios usulíes?"
+        },
+        {
+          "type": "p",
+          "text": "Una de las preguntas más repetidas y habituales de las personas religiosas que se dedican al estudio es esta: ¿cuál es la diferencia entre los «ajbaríes» y los «usulíes» y, en definitiva, qué pretenden enseñar y transmitir estas dos perspectivas?"
+        },
+        {
+          "type": "p",
+          "text": "La realidad es que después del inicio de la era de la Ocultación y de la falta de acceso directo de los shiíes al Sagrado Imam al-Zamán (que Dios apresure su alivio), surgieron entre los shiíes muchas escuelas y corrientes, todas las cuales pretendían continuar el camino de la Gente de la Casa (paz sea sobre él)."
+        },
+        {
+          "type": "p",
+          "text": "Estas escuelas no se reducen únicamente a los «ajbaríes» y los «usulíes», y existen también otras escuelas y corrientes en este ámbito; pero en este breve escrito, de entre toda esta serie de cuestiones y en medio de todas esas corrientes y escuelas, se realizará tan solo una media mirada y un examen sucinto respecto de estas dos escuelas, a fin de que se disipen nuestras principales ambigüedades en la definición de estas dos escuelas."
+        },
+        {
+          "type": "p",
+          "text": "En estos breves escritos se presentarán estas dos escuelas con una exposición concisa y resumida; y los distinguidos lectores que deseen conocer estas dos escuelas de manera más amplia y precisa pueden remitirse a otras fuentes."
+        },
+        {
+          "type": "p",
+          "text": "Este texto ha sido escrito con el espíritu y el gusto de la «defensa del hadiz», y en este escrito se procura exponer la centralidad del «hadiz» en la religiosidad."
+        },
+        {
+          "type": "p",
+          "text": "Jabar significa hadiz; por lo tanto, «ajbarí» significa aquel que sostiene que debe tomar su religión únicamente de las dos Pesadas [los hadiz y el Sagrado Corán]."
+        },
+        {
+          "type": "p",
+          "text": "Los «ajbaríes» sostienen que la única fuente válida para el conocimiento de los deberes religiosos son «los relatos y los hadiz de la Gente de la Casa», y que la razón humana no desempeña en este ámbito un papel independiente. No aceptan la emulación de un imam no infalible, rechazan el uso de la ciencia del «rijal» y de las conjeturas iŷtihádicas, y enfatizan que se debe confiar en las colecciones de hadiz y actuar conforme a ellas."
+        },
+        {
+          "type": "p",
+          "text": "En cambio, los «muŷtahidín» y los «usulíes» consideran que la «razón» y el «iŷtihad» deben colocarse junto a el Sagrado Corán y al hadiz."
+        },
+        {
+          "type": "p",
+          "text": "Los «ajbaríes» y los «muŷtahidín» han tenido a lo largo de la historia numerosas disputas y discrepancias entre sí. Una de las discrepancias más importantes entre los «ajbaríes» y los «muŷtahidín» concierne a su mirada sobre la validez de los relatos y, en particular, de la «ciencia del rijal»."
+        },
+        {
+          "type": "p",
+          "text": "Los muŷtahidín dicen: para aceptar un hadiz debe examinarse su isnad a través de la ciencia del rijal, de modo que todos sus transmisores sean dignos de confianza; mientras que los ajbaríes no aceptan este fundamento y dicen: este no es el método de la Gente de la Casa (paz sea sobre él) ni de los compañeros especiales de la Gente de la Casa, y este método ha sido tomado de los seguidores de la sunna de Mu'awiya (la maldición de Dios sea sobre él) y de los adeptos de los dirigentes del golpe de Saqifa."
+        },
+        {
+          "type": "p",
+          "text": "Los ajbaríes tienen certeza en la autenticidad de las compilaciones antiguas de relatos, como el noble libro al-Kafi y Wasa'il al-Shi'a."
+        },
+        {
+          "type": "p",
+          "text": "Los ajbaríes dicen: si el contenido de un hadiz es conforme a el Sagrado Corán y a la sunna, eso basta para confiar en él [incluso si su rijal y su isnad son débiles]; mientras que los usulíes y los muŷtahidín dicen: el criterio de autenticidad de un hadiz es un «isnad correcto» y su conformidad con las «reglas usulíes»."
+        },
+        {
+          "type": "p",
+          "text": "Para informaciones más precisas y un conocimiento mayor, remitámonos, por favor, a otras fuentes; pero recordemos que el iŷtihad, en sus comienzos, era miembro del campo de Saqifa, y que con el paso del tiempo, por negligencia, descuido e inadvertencia de los chiíes, penetró en el interior del campo de Gadir."
+        },
+        {
+          "type": "p",
+          "text": "La situación actual de los chiíes y la formación de un gobierno religioso en ausencia del Imam infalible por parte de un grupo de filósofos y sufíes, y el alejamiento de la religión y la hostilidad contra la religión que imperan sobre la sociedad iraní, son de los resultados de la actuación del grupo usulí."
+        },
+        {
+          "type": "p",
+          "text": "¡Oh Dios!, bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-010",
+      "title": "10- Definición de muytahid según las perspectivas usulí y ajbarí",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10538",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El ajbarismo y el usulismo son dos escuelas en el ámbito de la exposición y el relato de las noticias y los hadiz de la Gente de la Casa (paz sea sobre ellos), y cada una de ellas pretende caminar por la senda correcta."
+        },
+        {
+          "type": "p",
+          "text": "Desde el punto de vista de los usulíes, el «muŷtahid» es aquel que, mediante el uso de reglas cuyo nombre es «usul al-fiqh», puede deducir el dictamen de Dios a partir de las pruebas. En palabras sencillas, puede comprender qué dictamen ha dado Dios en tal o cual asunto."
+        },
+        {
+          "type": "p",
+          "text": "En este tipo de visión, si usted rechaza el dictamen del muŷtahid, es como si hubiera rechazado el dictamen de Dios, y esto se considera asociación con Dios."
+        },
+        {
+          "type": "p",
+          "text": "Por otro lado, los ajbaríes creen que se debe recurrir al «jurista narrador del hadiz del Imam infalible (paz sea sobre él)»; y el jurista está obligado a dar respuesta a quienes consultan a partir del hadiz y de los versículos de el Sagrado Corán."
+        },
+        {
+          "type": "p",
+          "text": "Los sabios ajbaríes creen que el sabio no tiene derecho a dar opinión y juicio por su propia cuenta; sino que debe hacer llegar a la gente la palabra de el Sagrado Corán o la palabra de la Prueba de Dios."
+        },
+        {
+          "type": "p",
+          "text": "Los muŷtahidín usulíes dicen: nosotros también hacemos llegar a la gente la palabra de el Sagrado Corán o la palabra de la Prueba de Dios; pero en respuesta, los ajbaríes creen que este «usul al-fiqh» del que los muŷtahidín hacen alarde no es tan límpido ni está tomado de la Gente de la Casa, y que algunas de sus cuestiones o bien son «fabricadas» o bien han sido tomadas de los libros, fuentes y noticias de los seguidores del golpe de Saqifa."
+        },
+        {
+          "type": "p",
+          "text": "Se recomienda, para la precisión en la investigación, remitirse a las fuentes originales..."
+        },
+        {
+          "type": "p",
+          "text": "Nota:"
+        },
+        {
+          "type": "p",
+          "text": "La redacción del canal Tarid profesa un respeto especial y particular por todos los sabios que transmiten la religión a la gente según el método de la Gente de la Casa, y por supuesto debemos saber que tanto los sabios ajbaríes como los sabios usulíes han sido fuente de servicios y de preservación del patrimonio chií; pero algunos de los sabios usulíes han sido también origen de grandes y devastadores errores."
+        },
+        {
+          "type": "p",
+          "text": "Por ejemplo, la fetua del Sheij Ya'far Kashif al-Ghita', al amenazar a Fath-'Ali Shah Qayar con emitir una fetua en su contra y una fetua para la guerra contra Rusia, hizo que extensas regiones de las tierras chiíes cayeran en manos de los rusos eslavos y ortodoxos."
+        },
+        {
+          "type": "p",
+          "text": "Asimismo, la emisión de la fetua de matar al difunto Mirza Muhammad Ajbari, lo cual condujo al martirio de dicho difunto y a la molestia y el hostigamiento de los miembros de su casa."
+        },
+        {
+          "type": "p",
+          "text": "Peor aún que todo eso, este muytahid y faquíh usulí negó y debilitó las noticias y los relatos relativos al martirio de la señora Madre, Fátima Zahra (paz sea sobre ella)."
+        },
+        {
+          "type": "p",
+          "text": "¡Oh Dios! Bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-011",
+      "title": "11- Más allá de la disputa entre ajbarismo y usulismo",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10571",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¡Nuestro objetivo no es ser ajbarí ni usulí.!"
+        },
+        {
+          "type": "p",
+          "text": "La disputa entre el ajbarismo y el usulismo» siempre ha existido y al parecer siempre existirá."
+        },
+        {
+          "type": "p",
+          "text": "Pero, en verdad, ¿por qué debe haber una «disputa» entre estos dos?! ¿Por qué debe haber entre estas dos escuelas una divergencia «ardiente», llena de expresiones impropias?!"
+        },
+        {
+          "type": "p",
+          "text": "Nosotros tenemos intelecto y capacidad de análisis y facultad de evaluación y capacidad de discernimiento y poder de distinción, y mejor que todo ello, tenemos las noticias y los hadices de los Ahl al-Bayt (paz sea sobre ellos), que son el criterio decisivo en los problemas, las ambigüedades y los acontecimientos que ocurren."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso con solo esto no se puede comprender cuál escuela tiene un método «correcto» o «más correcto»?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso es forzoso insultar, hablar mal y sin medida y acusar?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso se debe emitir una fetua de muerte y un dictamen de apostasía?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no es posible que ambas escuelas tengan contenidos útiles y correctos, pero que una prevalezca y tenga superioridad sobre la otra [en cuanto a corrección]?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Por qué se debe calumniar?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Por qué se debe denigrar?!"
+        },
+        {
+          "type": "p",
+          "text": "En realidad, una pregunta más importante: si nosotros, los chiíes imamíes, queremos aprender las ciencias religiosas y las creencias correctas, ¿es forzoso que seamos ajbaríes o usulíes?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso no es posible que no seamos ni ajbaríes ni usulíes?!"
+        },
+        {
+          "type": "p",
+          "text": "Debemos profundizar un poco en estas dos escuelas y ver qué dicen."
+        },
+        {
+          "type": "p",
+          "text": "Ciertamente no está previsto que debamos ser forzosamente uno de estos dos."
+        },
+        {
+          "type": "p",
+          "text": "¡Nuestro objetivo no es ser ajbarí ni usulí.!"
+        },
+        {
+          "type": "p",
+          "text": "Nuestro objetivo es la comprensión correcta y precisa de las «creencias»."
+        },
+        {
+          "type": "p",
+          "text": "Nuestro objetivo es el conocimiento correcto y preciso del «Imam infalible (paz sea sobre él)»."
+        },
+        {
+          "type": "p",
+          "text": "Nuestro objetivo es crecer y ascender en las enseñanzas doctrinales y de wilaya."
+        },
+        {
+          "type": "p",
+          "text": "El objetivo es la comprensión correcta de la religión de Dios."
+        },
+        {
+          "type": "p",
+          "text": "La disputa entre ajbaríes y usulíes no es en absoluto nuestro tema. Pero, a modo de información general, echaremos una mirada breve a estas dos escuelas y..."
+        },
+        {
+          "type": "p",
+          "text": "Por favor, para una investigación especializada remitámonos a otras fuentes distintas de este escrito."
+        },
+        {
+          "type": "p",
+          "text": "¡Oh Dios! Bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-012",
+      "title": "12- El lugar del hadiz en la ética chií",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10595",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La ética en el chiismo proviene de las instrucciones de los Imames Purificados (paz sea sobre ellos)."
+        },
+        {
+          "type": "p",
+          "text": "Uno de los análisis más vacíos que se ha difundido entre algunas personas religiosas, y que lamentablemente es infantil y carece de peso científico y de prueba racional, es que, por ejemplo, en cuanto una persona en medio de un grupo habla de «hadiz» o exige un hadiz o busca una prueba narrativa y hadítica, algunas personas muy pronto le dicen: «¿Eres ajbarí?!» y utilizan esta palabra de tal modo que, por ejemplo, parecen estar denigrando y destruyendo a esa persona o intentan mostrarla como alguien con inclinaciones desviadas y como parte de minorías religiosas."
+        },
+        {
+          "type": "p",
+          "text": "Mientras que nosotros tenemos el deber de buscar «prueba» en la religiosidad y en la práctica de la religión de Dios."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso pedir una prueba y exigir un hadiz es una desviación?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Por qué alguien debería molestarse, dolerse y angustiarse porque una persona busca el «hadiz de Muhammad y la familia de Muhammad»?!"
+        },
+        {
+          "type": "p",
+          "text": "¡Solo un nasibí seguidor del golpe de Saqifa puede tener enemistad y oposición a tal asunto!"
+        },
+        {
+          "type": "p",
+          "text": "Por ello, este tipo de juicios que pretenden ponerle una etiqueta a alguien [¡y además una etiqueta de la que no tienen en absoluto conocimiento y que solo han oído de aquí y de allá!]; son injustos, antieticos y completamente incorrectos, y su razón es también la escasa cultura en el ámbito de la historia de los ulemas chiíes. Porque la mitad de los ulemas chiíes [y más bien la mayoría] han estado centrados en el hadiz y han tenido inclinaciones hadíticas."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso también se les debe insultar?!"
+        },
+        {
+          "type": "p",
+          "text": "Nuestro objetivo es que podamos explicar en esta serie de escritos que la diferencia de perspectiva siempre ha existido entre los chiíes y los ulemas, y que esta diferencia no debe conducir a la denigración y la destrucción."
+        },
+        {
+          "type": "p",
+          "text": "Por favor, para una investigación especializada remitámonos a otras fuentes distintas de este escrito y no nos contentemos únicamente con esta serie de escritos.!"
+        },
+        {
+          "type": "p",
+          "text": "¡Oh Dios! Bendice a Muhammad y a la familia de Muhammad y apresura su alivio."
+        }
+      ]
+    },
+    {
+      "id": "ch-013",
+      "title": "13- Necesidad de conocer los fundamentos de usulíes y ajbaríes",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10617",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¡Es bueno que aprendamos los fundamentos de los usulíes y los ajbaríes y estudiemos sobre ello!"
+        },
+        {
+          "type": "p",
+          "text": "¿Por qué en nuestra sociedad [incluso en la sociedad científica y hawzawi] la inclinación hacia el «hadiz» y el tomar el «hadiz» como base se considera una desviación doctrinal?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Por qué algunas personas han fabricado una etiqueta llamada «ajbarí» y «ajbarismo», y en cuanto una persona quiere investigar un hadiz o busca una prueba narrativa y hadítica para un tema o una cuestión, muy pronto le dicen «ajbarí»?!"
+        },
+        {
+          "type": "p",
+          "text": "El punto interesante es también que la mayoría de quienes ponen etiquetas no tienen ellos mismos una definición correcta y precisa de la palabra «ajbarí»."
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso es una desviación que una persona quiera saber cuál es la opinión de los Ahl al-Bayt (paz sea sobre ellos) en cada asunto?!"
+        },
+        {
+          "type": "p",
+          "text": "Es decir, ¿acaso el Día de la Resurrección será reprendida por haber ido tras las noticias y los hadices de Muhammad (paz y bendiciones sobre él y los suyos) y de su familia pura e infalible, que son las pruebas de Dios sobre Sus criaturas?!"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso la inclinación al hadiz y la centralidad del hadiz no son un «valor»?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso la exigencia del hadiz no es un «privilegio»?"
+        },
+        {
+          "type": "p",
+          "text": "En una época en que la huida de la religión y la hostilidad contra la religión se han vuelto comunes, ¿acaso no es valioso que todavía haya personas que buscan la palabra, el discurso y las noticias de Muhammad y de la familia de Muhammad?"
+        },
+        {
+          "type": "p",
+          "text": "¿Acaso es lícito que a las gentes de investigación que buscan aprender el hadiz las rechacemos con una sola etiqueta y las volvamos frías y desesperanzadas respecto de la religión y la religiosidad?"
+        },
+        {
+          "type": "p",
+          "text": "Por favor, para una investigación especializada consúltense otras fuentes distintas de este escrito, y no se limite uno únicamente a esta serie de escritos."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio"
+        }
+      ]
+    },
+    {
+      "id": "ch-014",
+      "title": "14- La atribución injusta de irracionalismo a los ajbaríes",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10639",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "¿Acaso los sabios akhbaríes no tienen intelecto?"
+        },
+        {
+          "type": "p",
+          "text": "Uno de los reproches más asombrosos que los sabios usulíes dirigen a los sabios akhbaríes es que estos no aceptan el intelecto."
+        },
+        {
+          "type": "p",
+          "text": "Semejante creencia falsa hace que las personas, sin ningún estudio ni investigación, lleguen sin querer a sentir aversión por los akhbaríes."
+        },
+        {
+          "type": "p",
+          "text": "Las personas imaginan y sienten cuán atrasados están ellos. Después de todo, ¿acaso es posible que alguien se mantenga alejado y distante del intelecto, esta bendición otorgada por Dios y este imán interior?"
+        },
+        {
+          "type": "p",
+          "text": "Pero esto no es más que una mentira y una acusación deliberada y rencorosa. Es una palabra y un discurso sobre el cual muchas personas no han investigado y que solo han aceptado por confiar en el poder propagandístico y la propaganda dominante sobre los seminarios religiosos y la sociedad."
+        },
+        {
+          "type": "p",
+          "text": "Si somos un poco inteligentes, advertiremos una contradicción en esta afirmación."
+        },
+        {
+          "type": "p",
+          "text": "Por un lado dicen: los akhbaríes son, de manera extrema, gente del hadiz y centrados en el hadiz; y por otro lado dicen: los akhbaríes no aceptan el intelecto."
+        },
+        {
+          "type": "p",
+          "text": "La pregunta es esta: si los akhbaríes son gente del hadiz y hacen hincapié en la obediencia pura a los hadices, entonces sin duda han visto en los libros shiíes los hadices relativos al intelecto; y sin duda están al tanto del elogio del intelecto por parte de la Gente de la Casa (paz sea sobre ellos)."
+        },
+        {
+          "type": "p",
+          "text": "Pues bien, este grupo de akhbaríes jamás rechaza ni niega un hadiz. Por lo tanto, no pueden rechazar el intelecto ni dejar de aceptarlo."
+        },
+        {
+          "type": "p",
+          "text": "Entonces"
+        },
+        {
+          "type": "p",
+          "text": "¿de dónde ha venido este asunto de la «negación del intelecto» por parte de los akhbaríes?"
+        },
+        {
+          "type": "p",
+          "text": "¿Cuál es la raíz de esta afirmación errónea?"
+        },
+        {
+          "type": "p",
+          "text": "¿Cuál es, en realidad, la opinión de los akhbaríes acerca del intelecto?..."
+        },
+        {
+          "type": "p",
+          "text": "Por favor, para una investigación especializada consúltense otras fuentes distintas de este escrito, y no se limite uno únicamente a esta serie de escritos."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio"
+        }
+      ]
+    },
+    {
+      "id": "ch-015",
+      "title": "15- La visión de Allamah Maylisi el Primero sobre los Cuatro Libros",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:10924",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El punto de vista del Allameh Mulla Muhammad Taqi Maylisi acerca de los libros de los líderes del hadiz"
+        },
+        {
+          "type": "p",
+          "text": "«Los hadices mursal de Muhammad ibn Ya‘qub al-Kulayni y de Muhammad ibn Babawayh Qomi [Shaykh as-Saduq] —que la misericordia de Dios sea sobre ambos—, e incluso todos sus hadices que se encuentran en \"al-Kafi\" y en \"Kitab man la yahduruhu al-faqih\", pueden considerarse todos sahih; pues el testimonio de estos dos grandes shaykhs no es inferior al testimonio de los expertos en ‘ilm al-rijal, sino que ciertamente es mejor.»"
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Lawami‘-e Sahibqirani, vol. 1, p. 105."
+        },
+        {
+          "type": "p",
+          "text": "Oh Dios, bendice a Muhammad y a la familia de Muhammad y apresura su alivio"
+        }
+      ]
+    },
+    {
+      "id": "ch-016",
+      "title": "16- Palabra de Amir al-Mu'minin (AS) sobre los tipos de hadiz",
+      "depth": 1,
+      "volume": 1,
+      "source_ref": "Q3:11383",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Su Santidad, nuestro maestro el Imam, Amir al-Mu'minin ‘Ali (paz sea sobre él), dijo acerca de los hadices transmitidos del noble Mensajero de Dios (paz y bendiciones sobre él y los suyos):"
+        },
+        {
+          "type": "p",
+          "text": "¡Oh gente! Los hadices que están al alcance de la gente son a la vez verdaderos y falsos; a la vez veraces y mendaces; a la vez abrogantes y abrogados; a la vez generales y particulares; a la vez claros y ambiguos; a la vez hadices que fueron correctamente preservados y hadices que fueron transmitidos con conjetura y suposición."
+        },
+        {
+          "type": "p",
+          "text": "En tiempos del Profeta (paz y bendiciones sobre él y los suyos) se le atribuyeron tantas mentiras que se puso de pie y pronunció un sermón y dijo: «Quien deliberadamente me atribuya una mentira, su morada estará llena de fuego»."
+        },
+        {
+          "type": "p",
+          "text": "Sabed que quienes transmiten hadices son de cuatro clases, y no hay una quinta:"
+        },
+        {
+          "type": "p",
+          "text": "Primero, el hipócrita que aparenta tener fe y lleva la máscara del Islam. No teme el pecado ni se aparta de él, y deliberadamente atribuye mentiras al Profeta (paz y bendiciones sobre él y los suyos). Si la gente supiera que es un hipócrita mentiroso, no aceptarían de él ni confirmarían su palabra mendaz; pero, con ignorancia, dicen: él es de los compañeros del Profeta, vio al Mensajero de Dios, oyó de él un hadiz y lo tomó de él; por eso aceptan su hadiz mentiroso, mientras que Dios te ha informado de los hipócritas como era debido y te ha descrito su condición. Ellos permanecieron después del Profeta (paz y bendiciones sobre él y los suyos) y se acercaron a los líderes del extravío y a los que invitan al fuego con mentiras y calumnias; entonces se les concedió autoridad y gobierno, y montaron sobre los cuellos de la gente, y por medio de ellos alcanzaron el mundo. En verdad, la gente también está con los sultanes y con el mundo, salvo aquel a quien Dios protege; este es uno de aquellos cuatro grupos."
+        },
+        {
+          "type": "p",
+          "text": "Segundo: son los que yerran, es decir, aquel que oyó algo del Profeta (paz y bendiciones sobre él y los suyos) con duda y no memorizó correctamente su palabra, y tomó algo por conjetura, pero no miente deliberadamente; narra lo que tiene a su disposición, actúa conforme a ello y dice: «Yo lo oí del Profeta (paz y bendiciones sobre él y los suyos)». Si los musulmanes supieran que se equivocó y que lo tuvo por algo irreal, no lo aceptarían de él; y él mismo, si llegara a saber que se había equivocado, lo abandonaría."
+        },
+        {
+          "type": "p",
+          "text": "Tercero: los ignorantes que no conocen el hadiz. Se trata de quien oyó que el Profeta (paz y bendiciones sobre él y los suyos) ordenó algo y luego lo prohibió, sin que él lo supiera; o que oyó que prohibió algo y luego lo ordenó, sin que él tuviera conocimiento de ello. Así, memorizó lo abrogado, pero no conoce lo abrogante. Si supiera que su hadiz está abrogado, lo abandonaría; y si los musulmanes tampoco supieran que su narración está abrogada, la abandonarían."
+        },
+        {
+          "type": "p",
+          "text": "Cuarto: los memorizadores veraces. La cuarta categoría es aquel que, por Dios, no miente ni atribuye mentira a Su Profeta; detesta la mentira por temor a Dios y por respeto al Mensajero de Dios (paz y bendiciones sobre él y los suyos), y no se equivocó en lo que oyó del Profeta (paz y bendiciones sobre él y los suyos), sino que lo memorizó con todos sus aspectos. Y lo transmite tal como lo oyó, sin disminución ni añadidura. Así, memorizó lo abrogante y actuó conforme a ello, y memorizó lo abrogado y se mantuvo alejado de ello; reconoció lo particular y lo general, lo firme y lo ambiguo, y colocó cada uno en su lugar."
+        },
+        {
+          "type": "p",
+          "text": "A veces, una palabra del Mensajero de Dios (paz y bendiciones sobre él y los suyos) tenía dos sentidos: una expresión general y una expresión particular. Alguien la oía sin comprender la intención de Dios y de Su Profeta en aquella expresión; entonces la interpretaba según su propio deseo y la memorizaba y transmitía sin conocer su significado real, ni para qué fin había sido pronunciada, ni por qué se había dicho así. No todos los compañeros del Profeta (paz y bendiciones sobre él y los suyos) eran de aquellos que le preguntaban sobre algo y le pedían su significado real, hasta el punto de que algunos deseaban que un árabe beduino o un interrogador viniera y le preguntara algo, para que ellos escucharan la respuesta; pero yo, cada vez que algo me venía a la mente, preguntaba y lo memorizaba. Así pues, estas son las causas de la discrepancia en las narraciones que existen entre la gente."
+        },
+        {
+          "type": "p",
+          "text": "Fuente: Nahŷ al-balāgha: Sermón 210."
+        },
+        {
+          "type": "p",
+          "text": "¡Oh Dios! Bendice a Muḥammad y a la familia de Muḥammad, y apresura su alivio."
+        }
+      ]
+    }
+  ],
+  "title": "La accidentada historia del hadiz a través del tiempo"
+}
